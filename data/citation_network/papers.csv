@@ -1,0 +1,1001 @@
+id,title,authors,year,venue,field,citations_count
+PAPER_0354,Learning Query Processing for Systems,"Joseph Williams, Sean Clay",2010,SOSP,Systems,7
+PAPER_0069,Analyzing Neural Networks for Systems,"David Alvarez, Angel Perry",2010,ICML,Systems,10
+PAPER_0647,Efficient Optimization for Artificial Intelligence,"Robert Cortez, Mr. Daniel Martin",2010,ICML,Artificial Intelligence,1
+PAPER_0966,Efficient Query Processing for Databases,"Keith Meadows, Michael Dennis",2010,VLDB,Databases,4
+PAPER_0894,Scaling Query Processing for Systems,"Tammy Hill, Steven Carrillo",2010,FOCS,Systems,32
+PAPER_0263,Efficient Neural Networks for Databases,"Todd Moore, Michelle Jacobs",2010,VLDB,Databases,11
+PAPER_0652,Optimizing Graph Algorithms for Artificial Intelligence,"Rebecca Hoover, Matthew Baker",2010,NSDI,Artificial Intelligence,6
+PAPER_0062,Optimizing Neural Networks for Systems,"Helen Jones, Erin Edwards",2010,NeurIPS,Systems,27
+PAPER_0383,Optimizing Neural Networks for Databases,"Raymond Chapman, Haley Johnson",2010,VLDB,Databases,21
+PAPER_0071,Learning Deep Learning for Theory,"Patricia Rodriguez, Christopher Rubio",2010,NeurIPS,Theory,9
+PAPER_0653,Optimizing Optimization for Artificial Intelligence,"Grace Chavez, Crystal Cruz",2010,VLDB,Artificial Intelligence,4
+PAPER_0732,Optimizing Deep Learning for Systems,"Beth Hall, Dr. Nicole Trujillo",2010,SOSP,Systems,0
+PAPER_0923,Analyzing Neural Networks for Databases,"Joseph Davis, Philip Fernandez",2010,NeurIPS,Databases,6
+PAPER_0662,Learning Optimization for Systems,"Jack Moore, Dawn Wyatt",2010,CVPR,Systems,6
+PAPER_0195,Analyzing Optimization for Theory,"Thomas Atkins, Laura Mckinney",2010,CVPR,Theory,0
+PAPER_0558,Improving Distributed Systems for Theory,"Jon Clark, Erin Smith",2010,SOSP,Theory,7
+PAPER_0598,Understanding Neural Networks for Artificial Intelligence,"Donna Beck, Jasmine Frye",2010,VLDB,Artificial Intelligence,10
+PAPER_0951,Learning Optimization for Computer Networks,"Kim Carter, Rebecca Dougherty",2010,NSDI,Computer Networks,21
+PAPER_0975,Improving Deep Learning for Machine Learning,"Sean Hatfield, Tyler Avila",2010,ICML,Machine Learning,3
+PAPER_0565,Optimizing Graph Algorithms for Databases,"James Jefferson, Mariah Robles",2010,NeurIPS,Databases,7
+PAPER_0666,Scaling Query Processing for Artificial Intelligence,"Michael Martin, James Morgan",2010,STOC,Artificial Intelligence,10
+PAPER_0395,Scaling Query Processing for Systems,"Jennifer Taylor, Cody Reid",2010,NeurIPS,Systems,3
+PAPER_0074,Learning Distributed Systems for Theory,"Kathy Rivas, Stephanie Manning",2010,FOCS,Theory,5
+PAPER_0821,Learning Distributed Systems for Machine Learning,"Michelle Krause, Alexander Garrett",2010,NeurIPS,Machine Learning,2
+PAPER_0611,Optimizing Optimization for Computer Networks,"Thomas Short, Robert Griffin",2010,ICML,Computer Networks,51
+PAPER_0429,Learning Query Processing for Artificial Intelligence,"Steven Blevins, Brian Porter MD",2010,SIGMOD,Artificial Intelligence,2
+PAPER_0444,Optimizing Query Processing for Databases,"Chris Velazquez, Kristen Sloan",2010,CVPR,Databases,10
+PAPER_0090,Efficient Deep Learning for Databases,"Alexander Collins, Tina Sanders",2010,VLDB,Databases,13
+PAPER_0901,Optimizing Optimization for Machine Learning,"Katherine Graham, Priscilla Floyd",2010,CVPR,Machine Learning,25
+PAPER_0898,Understanding Neural Networks for Theory,"Susan Baldwin, Benjamin Duncan",2010,SIGCOMM,Theory,11
+PAPER_0813,Learning Neural Networks for Theory,"Amber Butler, Michael Carr",2010,VLDB,Theory,12
+PAPER_0579,Learning Distributed Systems for Systems,"Jesse Castro, Kara Sandoval",2010,VLDB,Systems,10
+PAPER_0408,Analyzing Graph Algorithms for Systems,"Tamara Riddle, Beth Cline",2010,CVPR,Systems,0
+PAPER_0933,Learning Query Processing for Computer Networks,"Samuel Ellis, Greg Tanner",2010,FOCS,Computer Networks,34
+PAPER_0112,Efficient Graph Algorithms for Theory,"Matthew Moore, Benjamin Smith",2010,SIGMOD,Theory,0
+PAPER_0964,Analyzing Optimization for Computer Networks,"Mr. Jimmy Flores Jr., Vanessa Rivera",2010,SIGMOD,Computer Networks,3
+PAPER_0629,Improving Graph Algorithms for Artificial Intelligence,"Jerry Jensen, Kevin Cunningham",2010,STOC,Artificial Intelligence,11
+PAPER_0834,Efficient Neural Networks for Artificial Intelligence,"Cheryl Mclean, Kelly Rowe",2010,SIGMOD,Artificial Intelligence,24
+PAPER_0835,Analyzing Distributed Systems for Computer Networks,"Shane Short, Megan Anderson",2010,CVPR,Computer Networks,7
+PAPER_0639,Optimizing Graph Algorithms for Databases,"Travis Hopkins, Nancy Webb",2010,FOCS,Databases,28
+PAPER_0965,Understanding Query Processing for Systems,"Kara Roberts, Veronica Berry",2010,SIGCOMM,Systems,3
+PAPER_0448,Learning Query Processing for Machine Learning,"Aimee Gonzalez, Elizabeth Dean",2010,VLDB,Machine Learning,17
+PAPER_0668,Optimizing Deep Learning for Machine Learning,"Charles Frost, Austin Walker",2010,NSDI,Machine Learning,11
+PAPER_0749,Improving Deep Learning for Computer Networks,"Zachary Ramos, Ethan Frey",2010,NSDI,Computer Networks,5
+PAPER_0346,Analyzing Optimization for Machine Learning,"Crystal Mann, Jonathan Brooks",2010,VLDB,Machine Learning,4
+PAPER_0306,Analyzing Deep Learning for Computer Networks,"Franklin Wright, David Molina",2010,NeurIPS,Computer Networks,4
+PAPER_0524,Improving Optimization for Artificial Intelligence,"Traci Vincent, Megan Adams",2010,SIGCOMM,Artificial Intelligence,2
+PAPER_0157,Improving Optimization for Databases,"Richard Smith, Jordan Chambers",2010,NeurIPS,Databases,8
+PAPER_0298,Understanding Neural Networks for Databases,"Victor Morris, Susan Davis",2010,NeurIPS,Databases,6
+PAPER_0852,Efficient Graph Algorithms for Machine Learning,"Valerie Reyes, Robert Garza",2010,NSDI,Machine Learning,21
+PAPER_0870,Efficient Deep Learning for Artificial Intelligence,"John Vaughn, Nicholas Terrell",2010,CVPR,Artificial Intelligence,13
+PAPER_0696,Analyzing Graph Algorithms for Computer Networks,"Jennifer Vaughn, Robert Woods",2010,NSDI,Computer Networks,23
+PAPER_0788,Scaling Query Processing for Computer Networks,"Jennifer Jenkins, Timothy Shannon",2010,SIGMOD,Computer Networks,21
+PAPER_0851,Scaling Query Processing for Machine Learning,"Rebecca Patel, Jason Oliver",2010,NeurIPS,Machine Learning,3
+PAPER_0291,Optimizing Neural Networks for Databases,"Gregory Peck, Denise Martinez",2010,SOSP,Databases,6
+PAPER_0496,Efficient Graph Algorithms for Systems,"Michael Bowen, Deborah Campbell",2010,VLDB,Systems,7
+PAPER_0941,Efficient Optimization for Machine Learning,"Eric Warner, Nicole Johnson",2010,NeurIPS,Machine Learning,9
+PAPER_0149,Analyzing Optimization for Computer Networks,"Keith Jennings, Amber Obrien",2010,NSDI,Computer Networks,17
+PAPER_0536,Scaling Neural Networks for Theory,"Catherine Davis, David Stokes",2010,SIGMOD,Theory,18
+PAPER_0014,Improving Query Processing for Systems,"Zachary Hicks, Anthony Rodriguez",2010,NeurIPS,Systems,1
+PAPER_0875,Optimizing Distributed Systems for Machine Learning,"Nicole Acosta, Amy Kennedy",2010,NSDI,Machine Learning,0
+PAPER_0715,Scaling Optimization for Theory,"Adam Brooks, Justin Foster",2010,NSDI,Theory,23
+PAPER_0888,Optimizing Query Processing for Computer Networks,"Leah Lee, Michael White",2010,FOCS,Computer Networks,8
+PAPER_0847,Optimizing Query Processing for Machine Learning,"David Walker, Lisa Durham",2010,ICML,Machine Learning,6
+PAPER_0164,Optimizing Optimization for Databases,"Jeremy Sampson, Ariana Jennings",2010,NSDI,Databases,11
+PAPER_0727,Scaling Neural Networks for Databases,"Dawn Little, Stephen Boyer",2010,CVPR,Databases,3
+PAPER_0717,Analyzing Deep Learning for Artificial Intelligence,"Phillip Kent, Melinda Mitchell",2010,STOC,Artificial Intelligence,8
+PAPER_0035,Scaling Query Processing for Systems,"Jordan Henderson, Whitney Peters",2010,STOC,Systems,8
+PAPER_0928,Analyzing Deep Learning for Artificial Intelligence,"Steven Griffith, Erika Gonzalez",2010,SIGMOD,Artificial Intelligence,3
+PAPER_0705,Understanding Optimization for Systems,"Mercedes Miller, Brian Brown",2010,SIGMOD,Systems,2
+PAPER_0170,Efficient Distributed Systems for Computer Networks,"Allison Smith, Cynthia Morris",2010,NeurIPS,Computer Networks,1
+PAPER_0790,Understanding Neural Networks for Machine Learning,"Debra Bradley, David Mcdaniel",2010,CVPR,Machine Learning,2
+PAPER_0537,Analyzing Distributed Systems for Computer Networks,"Catherine Frazier, Brandon Kelly",2010,CVPR,Computer Networks,4
+PAPER_0792,Scaling Query Processing for Artificial Intelligence,"Samuel Henry, Corey Johnson",2010,NeurIPS,Artificial Intelligence,17
+PAPER_0992,Scaling Query Processing for Theory,"Stacy Harper, Gloria Mckinney",2010,STOC,Theory,7
+PAPER_0501,Learning Deep Learning for Systems,"Dennis Marshall, Derrick Brown",2011,SOSP,Systems,12
+PAPER_0219,Learning Distributed Systems for Theory,"Rhonda Martin, Jason Rhodes",2011,SIGCOMM,Theory,0
+PAPER_0235,Scaling Graph Algorithms for Artificial Intelligence,"Veronica King, Richard Cooper",2011,SIGMOD,Artificial Intelligence,19
+PAPER_0519,Optimizing Distributed Systems for Computer Networks,"Samuel Suarez, Corey Whitaker",2011,STOC,Computer Networks,1
+PAPER_0591,Improving Optimization for Systems,"Gregory Chambers, Miss Tina Gordon",2011,FOCS,Systems,0
+PAPER_0484,Analyzing Optimization for Machine Learning,"Courtney Chapman, Eric Barker",2011,NeurIPS,Machine Learning,12
+PAPER_0794,Understanding Neural Networks for Machine Learning,"Andrea Ho, Dr. Katherine Nguyen",2011,NeurIPS,Machine Learning,3
+PAPER_0554,Scaling Graph Algorithms for Theory,"Kara Hernandez, Lorraine Turner",2011,SIGMOD,Theory,11
+PAPER_0140,Improving Deep Learning for Machine Learning,"Amanda Jones, Tammie Bright",2011,NSDI,Machine Learning,12
+PAPER_0184,Improving Distributed Systems for Databases,"Renee Bruce, Sabrina Austin",2011,SIGMOD,Databases,21
+PAPER_0474,Efficient Neural Networks for Machine Learning,"Robert Stark, Zachary Robinson",2011,SOSP,Machine Learning,18
+PAPER_0797,Optimizing Neural Networks for Theory,"Kelly Hayes, Amanda Forbes",2011,FOCS,Theory,11
+PAPER_0202,Efficient Distributed Systems for Theory,"Joann Glass, Madison Weber",2011,FOCS,Theory,3
+PAPER_0784,Understanding Distributed Systems for Machine Learning,"Joshua Clark, Joshua Mcbride",2011,ICML,Machine Learning,18
+PAPER_0462,Scaling Distributed Systems for Systems,"Danielle Murray, Brenda Smith",2011,SIGCOMM,Systems,5
+PAPER_0921,Efficient Graph Algorithms for Computer Networks,"Todd Bishop, Christopher Porter",2011,SIGMOD,Computer Networks,14
+PAPER_0942,Analyzing Graph Algorithms for Systems,"Raymond Sawyer, Richard Wood",2011,NSDI,Systems,2
+PAPER_0215,Improving Query Processing for Artificial Intelligence,"Maria Henderson, Jack White",2011,FOCS,Artificial Intelligence,0
+PAPER_0913,Improving Query Processing for Computer Networks,"Joy Jackson, Sabrina Rodriguez",2011,NeurIPS,Computer Networks,13
+PAPER_0783,Efficient Distributed Systems for Systems,"Crystal Allen, Wesley Browning",2011,ICML,Systems,1
+PAPER_0795,Analyzing Query Processing for Databases,"David Sullivan, Nicolas James",2011,CVPR,Databases,0
+PAPER_0456,Optimizing Deep Learning for Computer Networks,"Robert Haynes, Emily Nelson",2011,STOC,Computer Networks,13
+PAPER_0931,Understanding Graph Algorithms for Artificial Intelligence,"Timothy Gibson, Chad Cortez",2011,STOC,Artificial Intelligence,6
+PAPER_0482,Understanding Optimization for Databases,"Eric Taylor, Travis Conner",2011,SOSP,Databases,15
+PAPER_0627,Scaling Deep Learning for Theory,"Julia Dunn MD, Brett Swanson",2011,ICML,Theory,10
+PAPER_0663,Efficient Distributed Systems for Computer Networks,"Jacob Hill, Nicole Gutierrez",2011,SIGCOMM,Computer Networks,24
+PAPER_0682,Analyzing Distributed Systems for Artificial Intelligence,"Karen Gomez, Debra Valentine",2011,SIGCOMM,Artificial Intelligence,13
+PAPER_0680,Improving Distributed Systems for Databases,"Megan Hall MD, Kelli Smith",2011,CVPR,Databases,4
+PAPER_0874,Learning Neural Networks for Databases,"Jennifer Yu, Donna Johnson",2011,SOSP,Databases,1
+PAPER_0679,Analyzing Deep Learning for Theory,"Kevin Johnson, Austin Schultz",2011,NeurIPS,Theory,2
+PAPER_0349,Scaling Optimization for Machine Learning,"Renee Browning, Brent Hernandez",2011,ICML,Machine Learning,5
+PAPER_0376,Analyzing Deep Learning for Machine Learning,"Michael Fuentes, Jennifer Porter",2011,CVPR,Machine Learning,0
+PAPER_0726,Learning Optimization for Databases,"Emily Morris, Amanda Pineda",2011,NeurIPS,Databases,13
+PAPER_0294,Improving Distributed Systems for Systems,"Dale Ryan, Melissa Taylor",2011,ICML,Systems,12
+PAPER_0271,Analyzing Graph Algorithms for Computer Networks,"Kenneth Edwards, Kathleen Robertson",2011,VLDB,Computer Networks,2
+PAPER_0050,Scaling Neural Networks for Systems,"Sandra Aguilar, Cameron Parker",2011,SIGMOD,Systems,3
+PAPER_0601,Scaling Graph Algorithms for Systems,"Kimberly Morrison, Tracey Phillips",2011,CVPR,Systems,6
+PAPER_0370,Efficient Neural Networks for Computer Networks,"Eric Rush, Manuel Brock",2011,SIGMOD,Computer Networks,0
+PAPER_0274,Understanding Graph Algorithms for Machine Learning,"Jessica Khan, Pamela Diaz",2011,SIGCOMM,Machine Learning,9
+PAPER_0042,Understanding Neural Networks for Systems,"Zachary Ferrell, Daniel Baker",2011,STOC,Systems,4
+PAPER_0034,Understanding Deep Learning for Databases,"James Brown, William Baker",2011,SOSP,Databases,12
+PAPER_0350,Optimizing Deep Learning for Systems,"Joseph Ochoa, James Watson",2011,NSDI,Systems,23
+PAPER_0051,Efficient Query Processing for Artificial Intelligence,"Rebecca Valencia, Christine Wright",2011,NeurIPS,Artificial Intelligence,6
+PAPER_0881,Understanding Deep Learning for Databases,"Wyatt Townsend II, Mark Clark",2011,NSDI,Databases,3
+PAPER_0873,Scaling Distributed Systems for Machine Learning,"Greg Osborne, Jose Harrison",2011,CVPR,Machine Learning,9
+PAPER_0342,Optimizing Deep Learning for Databases,"James Whitaker, Mr. Michael Scott PhD",2011,NSDI,Databases,5
+PAPER_0422,Efficient Distributed Systems for Machine Learning,"Ashley Edwards, Breanna Ayala",2011,SIGCOMM,Machine Learning,49
+PAPER_0824,Scaling Deep Learning for Artificial Intelligence,"Aaron Jennings, Nathaniel Gilbert",2011,ICML,Artificial Intelligence,3
+PAPER_0328,Learning Optimization for Systems,"Eric Thomas, Connie Turner",2011,STOC,Systems,3
+PAPER_0855,Optimizing Neural Networks for Theory,"Casey Blanchard, Brian Cervantes",2011,NSDI,Theory,26
+PAPER_0334,Learning Optimization for Computer Networks,"Nathaniel Lee, Michael Morrison",2011,SIGCOMM,Computer Networks,16
+PAPER_0085,Scaling Graph Algorithms for Artificial Intelligence,"Jamie Walton, Darlene Miller",2011,CVPR,Artificial Intelligence,1
+PAPER_0903,Scaling Optimization for Databases,"Heather Maldonado, Mark Benjamin",2011,NSDI,Databases,0
+PAPER_0009,Understanding Neural Networks for Artificial Intelligence,"Lisa Jackson, Carla Gray",2011,SIGCOMM,Artificial Intelligence,3
+PAPER_0897,Improving Graph Algorithms for Artificial Intelligence,"Cassandra Vasquez, Randy Robinson",2011,SIGMOD,Artificial Intelligence,0
+PAPER_0073,Improving Graph Algorithms for Theory,"Victoria Larson, Stephanie Salazar",2011,FOCS,Theory,2
+PAPER_0012,Analyzing Optimization for Theory,"Matthew Foster, Judy Baker",2011,FOCS,Theory,0
+PAPER_0649,Improving Neural Networks for Systems,"Kenneth Brown, Christopher Mullen",2011,SIGMOD,Systems,23
+PAPER_0305,Analyzing Graph Algorithms for Systems,"Samantha Robertson, Michael Lopez",2011,SIGCOMM,Systems,10
+PAPER_0403,Scaling Distributed Systems for Systems,"Zachary Cole, Robert Gonzales",2011,STOC,Systems,10
+PAPER_0353,Improving Deep Learning for Artificial Intelligence,"Adam Jackson, Mr. Richard Knight PhD",2011,FOCS,Artificial Intelligence,9
+PAPER_0507,Learning Query Processing for Artificial Intelligence,"William Graham, Lori Flowers MD",2012,NSDI,Artificial Intelligence,11
+PAPER_0494,Scaling Graph Algorithms for Machine Learning,"Anna Wheeler, Karen Johnson",2012,FOCS,Machine Learning,0
+PAPER_0860,Improving Distributed Systems for Artificial Intelligence,"Brandon Smith, Mrs. Bethany Phillips",2012,SOSP,Artificial Intelligence,30
+PAPER_0315,Analyzing Deep Learning for Artificial Intelligence,"Rhonda Chavez, Joyce Brown",2012,FOCS,Artificial Intelligence,1
+PAPER_0877,Improving Deep Learning for Databases,"Jonathan York, Casey Campbell",2012,VLDB,Databases,9
+PAPER_0317,Understanding Graph Algorithms for Systems,"Amber Cooper, Zachary Michael",2012,NeurIPS,Systems,4
+PAPER_0427,Analyzing Distributed Systems for Artificial Intelligence,"Lindsay Lawson, Melissa Abbott",2012,CVPR,Artificial Intelligence,2
+PAPER_0486,Scaling Graph Algorithms for Theory,"Amanda Guzman, Tracy Walker",2012,CVPR,Theory,6
+PAPER_0905,Scaling Distributed Systems for Machine Learning,"Cassandra Williams, Connor Dominguez",2012,SOSP,Machine Learning,36
+PAPER_0234,Understanding Optimization for Databases,"Katie Mcneil, Jeanette Harrison",2012,SOSP,Databases,24
+PAPER_0825,Analyzing Graph Algorithms for Computer Networks,"Christopher Rivera, Michael Hendricks",2012,STOC,Computer Networks,3
+PAPER_0418,Learning Optimization for Databases,"Danielle Watson, Carol Sanders",2012,SOSP,Databases,11
+PAPER_0910,Learning Optimization for Systems,"Judy Gregory, Brittany Riley",2012,FOCS,Systems,3
+PAPER_0827,Efficient Query Processing for Systems,"Richard Gutierrez, Sandy Evans",2012,NeurIPS,Systems,4
+PAPER_0400,Scaling Neural Networks for Theory,"Jim Newton, Krista Wilson",2012,VLDB,Theory,9
+PAPER_0836,Optimizing Optimization for Artificial Intelligence,"Julia Reeves, April Randolph",2012,NSDI,Artificial Intelligence,29
+PAPER_0266,Learning Graph Algorithms for Machine Learning,"Donna Frye, Dr. Michael Evans",2012,NSDI,Machine Learning,0
+PAPER_0208,Learning Deep Learning for Theory,"Gwendolyn Klein, Carrie Wright",2012,ICML,Theory,15
+PAPER_0381,Learning Distributed Systems for Computer Networks,"Jennifer Goodwin, Jessica Smith",2012,SOSP,Computer Networks,5
+PAPER_0922,Learning Neural Networks for Computer Networks,"Lori Patton, Aaron Young",2012,VLDB,Computer Networks,9
+PAPER_0464,Scaling Distributed Systems for Theory,"Lauren Green, Alison Brown",2012,ICML,Theory,14
+PAPER_0268,Understanding Optimization for Machine Learning,"Morgan Valencia, Bianca Wood",2012,VLDB,Machine Learning,2
+PAPER_0465,Improving Optimization for Artificial Intelligence,"Jill Anderson, Sandra Rivera",2012,SIGCOMM,Artificial Intelligence,4
+PAPER_0467,Understanding Query Processing for Systems,"Michael Thompson, Cody Ramirez",2012,SIGCOMM,Systems,8
+PAPER_0378,Understanding Distributed Systems for Systems,"Karen Morales DDS, Melissa Stephens",2012,FOCS,Systems,3
+PAPER_0201,Analyzing Neural Networks for Theory,"Mary Thompson, Kathleen Webster",2012,SIGMOD,Theory,2
+PAPER_0198,Analyzing Distributed Systems for Artificial Intelligence,"Jennifer Collins, Gary Jackson",2012,NeurIPS,Artificial Intelligence,1
+PAPER_0475,Understanding Neural Networks for Systems,"Rebecca Kelly, Sarah Thompson",2012,SIGCOMM,Systems,11
+PAPER_0369,Understanding Optimization for Theory,"Mr. David Wright, Linda Gonzalez",2012,SIGCOMM,Theory,2
+PAPER_0489,Analyzing Optimization for Machine Learning,"Derek Wright, David Rodriguez",2012,SIGMOD,Machine Learning,1
+PAPER_0935,Analyzing Neural Networks for Systems,"Angelica Vincent, Zachary Vargas PhD",2012,SOSP,Systems,0
+PAPER_0160,Scaling Neural Networks for Computer Networks,"Susan Turner, Charles Shah",2012,FOCS,Computer Networks,1
+PAPER_0091,Understanding Graph Algorithms for Systems,"Angela Vaughn, Ashley Barton",2012,NSDI,Systems,19
+PAPER_0132,Scaling Graph Algorithms for Computer Networks,"Yvonne Burns, Joshua Reed",2012,STOC,Computer Networks,11
+PAPER_0130,Optimizing Distributed Systems for Systems,"Katie Suarez, Desiree Tyler",2012,ICML,Systems,14
+PAPER_0684,Understanding Graph Algorithms for Computer Networks,"Dale Wright, Brittney Rodriguez",2012,STOC,Computer Networks,2
+PAPER_0025,Improving Deep Learning for Databases,"Jessica Holmes, Danny Morgan",2012,STOC,Databases,4
+PAPER_0028,Understanding Neural Networks for Theory,"Timothy Duncan, Richard Aguirre",2012,ICML,Theory,2
+PAPER_0678,Optimizing Optimization for Systems,"Kristine Carrillo, Tonya Ellis",2012,NSDI,Systems,8
+PAPER_0569,Understanding Optimization for Systems,"Jason Williams, Ernest Bush",2012,VLDB,Systems,3
+PAPER_0572,Efficient Optimization for Theory,"Michael Cruz, Kristin Huerta",2012,NSDI,Theory,1
+PAPER_0038,Efficient Deep Learning for Databases,"Angela Lopez, Megan Young",2012,STOC,Databases,10
+PAPER_0020,Understanding Query Processing for Computer Networks,"Paula Moreno, Fred Smith",2012,STOC,Computer Networks,5
+PAPER_0580,Scaling Graph Algorithms for Computer Networks,"Ashley Malone, Glenn Gallegos",2012,VLDB,Computer Networks,9
+PAPER_0764,Improving Deep Learning for Theory,"James Miller, Patricia Anderson",2012,SIGMOD,Theory,2
+PAPER_0583,Scaling Graph Algorithms for Computer Networks,"Jenna Bryant, Michelle Rodriguez",2012,SIGCOMM,Computer Networks,0
+PAPER_0656,Improving Graph Algorithms for Machine Learning,"John Anderson, Samantha Prince",2012,STOC,Machine Learning,5
+PAPER_0065,Learning Distributed Systems for Computer Networks,"Elizabeth Kelley, Dustin Jordan",2012,VLDB,Computer Networks,3
+PAPER_0645,Optimizing Distributed Systems for Systems,"Mr. Larry Shaw, Christopher Jones",2012,CVPR,Systems,4
+PAPER_0590,Analyzing Graph Algorithms for Machine Learning,"Michelle Walls, Christina Weber",2012,SOSP,Machine Learning,16
+PAPER_0743,Scaling Deep Learning for Databases,"Steve Miller PhD, Justin Hurley",2012,STOC,Databases,8
+PAPER_0625,Improving Query Processing for Computer Networks,"Matthew Hunt, Daniel Davenport",2012,SIGMOD,Computer Networks,4
+PAPER_0958,Optimizing Graph Algorithms for Theory,"Carlos Clarke, David Washington",2012,NeurIPS,Theory,12
+PAPER_0731,Scaling Distributed Systems for Systems,"Yolanda Garrett, Matthew Miles",2012,NSDI,Systems,2
+PAPER_0721,Learning Distributed Systems for Databases,"Crystal Hernandez, Glenn Collins DDS",2012,NeurIPS,Databases,3
+PAPER_0980,Optimizing Graph Algorithms for Computer Networks,"Jennifer Vasquez, Danielle Wilson",2012,SIGCOMM,Computer Networks,4
+PAPER_0786,Learning Optimization for Databases,"Brianna Fitzpatrick, Emily Grant",2012,SIGCOMM,Databases,6
+PAPER_0516,Scaling Query Processing for Databases,"William Ramos, Debra Butler",2012,NSDI,Databases,9
+PAPER_0162,Optimizing Optimization for Theory,"Natalie Bautista, Patrick Moore",2012,NeurIPS,Theory,1
+PAPER_0997,Efficient Deep Learning for Theory,"Tamara Harris, Cathy Bell",2012,ICML,Theory,11
+PAPER_0939,Learning Query Processing for Computer Networks,"Samantha Chavez, Justin Smith",2012,SOSP,Computer Networks,13
+PAPER_0521,Understanding Query Processing for Artificial Intelligence,"Kathy Reid, Andre Watson",2012,SIGCOMM,Artificial Intelligence,4
+PAPER_0153,Improving Neural Networks for Computer Networks,"Edward Burgess, Carlos Ryan",2012,VLDB,Computer Networks,0
+PAPER_0949,Efficient Distributed Systems for Artificial Intelligence,"Patrick Perez, Derek Frazier",2012,CVPR,Artificial Intelligence,15
+PAPER_0963,Optimizing Optimization for Theory,"Joshua Martin, Thomas Sullivan",2012,NSDI,Theory,14
+PAPER_0950,Efficient Deep Learning for Machine Learning,"Arthur Reed, Mr. Bryan Mckinney",2012,CVPR,Machine Learning,5
+PAPER_0692,Analyzing Distributed Systems for Computer Networks,"Jacqueline Dickerson, Christopher Anderson",2012,VLDB,Computer Networks,20
+PAPER_0055,Learning Optimization for Artificial Intelligence,"Richard Rodriguez, Shannon Walker",2013,NSDI,Artificial Intelligence,0
+PAPER_0004,Optimizing Neural Networks for Theory,"Gabrielle Davis, Ryan Munoz",2013,STOC,Theory,10
+PAPER_0059,Optimizing Distributed Systems for Machine Learning,"Victor Baker, Jeffrey Chandler",2013,CVPR,Machine Learning,6
+PAPER_0971,Scaling Distributed Systems for Computer Networks,"Heather Hernandez, Jaclyn Watson",2013,STOC,Computer Networks,1
+PAPER_0734,Efficient Optimization for Databases,"Mr. Edward Terry, Cody Bailey",2013,NeurIPS,Databases,1
+PAPER_0837,Improving Distributed Systems for Databases,"Linda Miller, Angel Meyer",2013,SIGCOMM,Databases,5
+PAPER_0021,Analyzing Neural Networks for Systems,"Sherry Decker, Anthony Humphrey",2013,SIGMOD,Systems,23
+PAPER_0260,Scaling Query Processing for Systems,"Amy Martinez, Christopher Morris",2013,SIGMOD,Systems,15
+PAPER_0850,Improving Distributed Systems for Theory,"Bethany Garcia, Rebecca Nguyen",2013,SOSP,Theory,13
+PAPER_0865,Improving Neural Networks for Databases,"Benjamin Smith, Katelyn Kim",2013,SIGMOD,Databases,3
+PAPER_0630,Improving Query Processing for Computer Networks,"Eugene Patterson, David Walker",2013,VLDB,Computer Networks,4
+PAPER_0304,Understanding Deep Learning for Computer Networks,"Rachel Bradley, Casey Chase",2013,SIGCOMM,Computer Networks,14
+PAPER_0340,Scaling Distributed Systems for Machine Learning,"Suzanne Wood, Justin Walker",2013,SIGMOD,Machine Learning,20
+PAPER_0405,Efficient Distributed Systems for Databases,"Carol Taylor, Daniel Brown",2013,SIGMOD,Databases,11
+PAPER_0406,Improving Neural Networks for Machine Learning,"Douglas Ryan, Michael Roberts",2013,VLDB,Machine Learning,4
+PAPER_0087,Scaling Query Processing for Systems,"Nicole Herring, Alex Hernandez",2013,STOC,Systems,0
+PAPER_0001,Improving Optimization for Machine Learning,"Angie Henderson, Daniel Wagner",2013,NeurIPS,Machine Learning,5
+PAPER_0024,Understanding Distributed Systems for Systems,"Joshua Blair, Eric Carney",2013,SOSP,Systems,0
+PAPER_0005,Scaling Optimization for Systems,"Monica Herrera, Jamie Arnold",2013,STOC,Systems,0
+PAPER_0053,Improving Optimization for Theory,"Sharon Cherry, Sierra Johnson",2013,FOCS,Theory,13
+PAPER_0695,Learning Deep Learning for Computer Networks,"Dr. Samuel Holmes DDS, Elizabeth Hart",2013,VLDB,Computer Networks,8
+PAPER_0677,Optimizing Distributed Systems for Databases,"Tina Walter, Laura Benson",2013,NSDI,Databases,9
+PAPER_0674,Analyzing Graph Algorithms for Artificial Intelligence,"Brandon Mitchell, Suzanne Bailey",2013,FOCS,Artificial Intelligence,15
+PAPER_0617,Analyzing Query Processing for Computer Networks,"David Hughes, Jessica Smith",2013,ICML,Computer Networks,1
+PAPER_0859,Efficient Graph Algorithms for Machine Learning,"Susan Torres, Jessica Haas",2013,NeurIPS,Machine Learning,4
+PAPER_0310,Efficient Graph Algorithms for Artificial Intelligence,"Casey Hernandez, Lisa Perry",2013,SIGMOD,Artificial Intelligence,0
+PAPER_0979,Understanding Graph Algorithms for Databases,"Dennis Blanchard, Kaitlyn Valdez",2013,SOSP,Databases,10
+PAPER_0704,Optimizing Deep Learning for Theory,"Jennifer White, Nicholas Stanley",2013,STOC,Theory,9
+PAPER_0719,Analyzing Distributed Systems for Computer Networks,"Lisa Nelson, Chelsea Smith",2013,SOSP,Computer Networks,10
+PAPER_0359,Optimizing Neural Networks for Computer Networks,"Kathryn Mccann, Jeffrey Roberson",2013,ICML,Computer Networks,3
+PAPER_0360,Improving Deep Learning for Databases,"Randy Friedman, Raymond Johnson",2013,VLDB,Databases,12
+PAPER_0670,Efficient Distributed Systems for Theory,"Theresa Wilkins, Jessica Harris",2013,STOC,Theory,3
+PAPER_0041,Improving Graph Algorithms for Artificial Intelligence,"Michael Evans, Paul Jones",2013,NeurIPS,Artificial Intelligence,14
+PAPER_0976,Understanding Neural Networks for Artificial Intelligence,"Jason Rocha, Justin Page",2013,SIGCOMM,Artificial Intelligence,9
+PAPER_0665,Optimizing Distributed Systems for Systems,"Michael Fitzgerald, Mary Adkins",2013,VLDB,Systems,13
+PAPER_0871,Analyzing Optimization for Computer Networks,"Dr. Julie Miller, Ann Kennedy",2013,NeurIPS,Computer Networks,0
+PAPER_0889,Learning Deep Learning for Machine Learning,"Megan Decker, Brent Garcia",2013,SIGMOD,Machine Learning,2
+PAPER_0048,Analyzing Neural Networks for Artificial Intelligence,"Aaron Wise, Deborah Figueroa",2013,FOCS,Artificial Intelligence,5
+PAPER_0882,Efficient Graph Algorithms for Systems,"Haley May, Audrey Jackson",2013,SIGMOD,Systems,6
+PAPER_0299,Improving Distributed Systems for Theory,"Kimberly Sharp, Susan Thompson",2013,SOSP,Theory,3
+PAPER_0510,Understanding Graph Algorithms for Machine Learning,"Jason Hernandez, Olivia Ayers",2013,SOSP,Machine Learning,1
+PAPER_0809,Scaling Graph Algorithms for Computer Networks,"Scott Stephens, Stephen Young",2013,NeurIPS,Computer Networks,1
+PAPER_0214,Improving Query Processing for Systems,"Robin Santiago, Nancy Jennings",2013,CVPR,Systems,3
+PAPER_0914,Analyzing Deep Learning for Databases,"Robert Walker PhD, Robert Hendrix",2013,NeurIPS,Databases,0
+PAPER_0117,Scaling Distributed Systems for Computer Networks,"Michael Lyons, Kathryn Snyder",2013,CVPR,Computer Networks,1
+PAPER_0616,Improving Optimization for Databases,"Brandon Brown, Kristin Andrews",2013,STOC,Databases,0
+PAPER_0806,Optimizing Graph Algorithms for Theory,"Susan Cunningham, Brittany Melton",2013,SIGMOD,Theory,2
+PAPER_0779,Efficient Deep Learning for Computer Networks,"James Moore, Harold Garrett",2013,SOSP,Computer Networks,2
+PAPER_0125,Improving Neural Networks for Machine Learning,"Isaiah Avila, Olivia Harris",2013,ICML,Machine Learning,0
+PAPER_0126,Optimizing Neural Networks for Computer Networks,"Tanya Kim, Barbara Dudley",2013,SOSP,Computer Networks,1
+PAPER_0470,Learning Optimization for Artificial Intelligence,"Lydia Pham, Virginia Casey",2013,CVPR,Artificial Intelligence,13
+PAPER_0561,Scaling Optimization for Theory,"John Garcia, Andrew Roberts",2013,ICML,Theory,1
+PAPER_0111,Learning Optimization for Databases,"Elizabeth Oliver DDS, Theresa Clark",2013,NSDI,Databases,0
+PAPER_0952,Improving Graph Algorithms for Systems,"Teresa Jones, Judith Miller",2013,VLDB,Systems,2
+PAPER_0804,Optimizing Graph Algorithms for Theory,"Becky Wilson, Jack Mills",2013,FOCS,Theory,5
+PAPER_0190,Scaling Distributed Systems for Machine Learning,"Karla Ramos, Paul Wilson",2013,VLDB,Machine Learning,1
+PAPER_0479,Improving Distributed Systems for Machine Learning,"Thomas Harris, Mitchell Sellers",2013,ICML,Machine Learning,4
+PAPER_0555,Scaling Graph Algorithms for Artificial Intelligence,"Mary Nelson, Breanna Rivas",2013,SIGMOD,Artificial Intelligence,1
+PAPER_0552,Efficient Graph Algorithms for Machine Learning,"Shawn Scott, Amber Vang",2013,VLDB,Machine Learning,3
+PAPER_0139,Analyzing Query Processing for Databases,"Shannon James, Nathan Malone",2013,STOC,Databases,12
+PAPER_0491,Optimizing Query Processing for Systems,"Joshua Garcia, Sean Curtis",2013,CVPR,Systems,2
+PAPER_0181,Improving Optimization for Artificial Intelligence,"Bryan Gomez, Nicole Parrish",2013,NSDI,Artificial Intelligence,5
+PAPER_0159,Optimizing Deep Learning for Artificial Intelligence,"Stephen Hoffman, Connie Brown",2013,SIGMOD,Artificial Intelligence,4
+PAPER_0161,Scaling Query Processing for Computer Networks,"Johnathan Davis, Brandy Chavez",2013,SIGCOMM,Computer Networks,9
+PAPER_0193,Improving Query Processing for Databases,"Adam Burgess, James Padilla",2013,ICML,Databases,1
+PAPER_0762,Optimizing Optimization for Systems,"Nicholas Long, Kurt Wagner",2013,SIGCOMM,Systems,21
+PAPER_0320,Learning Optimization for Theory,"Michael Stanley, Martha Bailey",2013,STOC,Theory,18
+PAPER_0613,Improving Neural Networks for Theory,"Kimberly Smith, Michael Ayala",2013,CVPR,Theory,5
+PAPER_0814,Learning Distributed Systems for Artificial Intelligence,"Linda Cobb, Jesse Riley",2013,STOC,Artificial Intelligence,3
+PAPER_0612,Learning Distributed Systems for Systems,"Steven Lee, Tiffany Jackson",2013,SOSP,Systems,2
+PAPER_0103,Analyzing Query Processing for Computer Networks,"Bryan Herrera, Cathy Robinson",2013,SIGMOD,Computer Networks,0
+PAPER_0754,Analyzing Deep Learning for Theory,"Desiree Spencer, Tammy Moore",2013,SOSP,Theory,14
+PAPER_0610,Learning Neural Networks for Machine Learning,"Erica Moon, Janice Fernandez",2013,FOCS,Machine Learning,12
+PAPER_0437,Understanding Deep Learning for Theory,"Jesse Lynch, Patrick Yang",2013,NeurIPS,Theory,6
+PAPER_0104,Scaling Deep Learning for Artificial Intelligence,"Dr. William Warren, Brian Lee",2013,NSDI,Artificial Intelligence,3
+PAPER_0096,Improving Optimization for Systems,"Debra Christian, Angelica Keith",2013,NeurIPS,Systems,34
+PAPER_0450,Efficient Optimization for Artificial Intelligence,"Danielle Smith, David Reed",2014,SIGMOD,Artificial Intelligence,5
+PAPER_0722,Learning Neural Networks for Computer Networks,"Mrs. Raven Rivera DVM, Amy Rowe",2014,CVPR,Computer Networks,3
+PAPER_0805,Learning Optimization for Systems,"Richard Hunt, Jamie James",2014,VLDB,Systems,6
+PAPER_0691,Understanding Deep Learning for Databases,"John Austin, Jonathan Clark",2014,NeurIPS,Databases,9
+PAPER_0628,Scaling Graph Algorithms for Computer Networks,"Mr. Carl Rios, Manuel Mccullough",2014,FOCS,Computer Networks,5
+PAPER_0623,Improving Distributed Systems for Systems,"Kristen Peters, Aaron Carlson",2014,ICML,Systems,9
+PAPER_0413,Efficient Distributed Systems for Systems,"Heather Brown, Claudia Jordan",2014,SIGMOD,Systems,7
+PAPER_0339,Learning Graph Algorithms for Databases,"Jose Crawford, William Harrison",2014,STOC,Databases,8
+PAPER_0421,Optimizing Deep Learning for Computer Networks,"Virginia Henderson, Benjamin Reyes",2014,NSDI,Computer Networks,0
+PAPER_0548,Optimizing Optimization for Artificial Intelligence,"Rodney Evans, Nicholas Carlson",2014,STOC,Artificial Intelligence,1
+PAPER_0787,Analyzing Optimization for Artificial Intelligence,"Bailey Stewart, Monica Cannon",2014,CVPR,Artificial Intelligence,4
+PAPER_0520,Scaling Graph Algorithms for Theory,"Danielle Bryant, Michele Hill",2014,NeurIPS,Theory,14
+PAPER_0327,Optimizing Graph Algorithms for Computer Networks,"Robert Dennis, Kyle Chambers",2014,NSDI,Computer Networks,3
+PAPER_0863,Learning Deep Learning for Artificial Intelligence,"James Gardner, Karen Lopez",2014,VLDB,Artificial Intelligence,5
+PAPER_0325,Scaling Graph Algorithms for Theory,"Andrew Harper, Amber Yang",2014,STOC,Theory,0
+PAPER_0550,Analyzing Optimization for Artificial Intelligence,"Travis Hull, Darryl Acosta",2014,NeurIPS,Artificial Intelligence,3
+PAPER_0737,Efficient Distributed Systems for Systems,"Cody Smith, Patty Allen",2014,STOC,Systems,7
+PAPER_0688,Understanding Neural Networks for Computer Networks,"Karen Fernandez, Jennifer Parks",2014,STOC,Computer Networks,18
+PAPER_0472,Scaling Distributed Systems for Databases,"Francis Robinson, Paula Brown",2014,SIGMOD,Databases,3
+PAPER_0451,Efficient Neural Networks for Databases,"Sherry Tapia, Matthew Sweeney",2014,SIGCOMM,Databases,4
+PAPER_0452,Efficient Query Processing for Artificial Intelligence,"Ashley Moreno, Johnathan Brown",2014,NSDI,Artificial Intelligence,23
+PAPER_0578,Analyzing Optimization for Systems,"Christine Powers, Heidi Brown",2014,SIGMOD,Systems,2
+PAPER_0577,Scaling Graph Algorithms for Theory,"April Davis, Lisa Torres",2014,ICML,Theory,1
+PAPER_0815,Scaling Graph Algorithms for Systems,"Anna Evans, James Jones",2014,NSDI,Systems,0
+PAPER_0368,Understanding Neural Networks for Artificial Intelligence,"Charles Turner, Arthur Hamilton MD",2014,SIGCOMM,Artificial Intelligence,9
+PAPER_0838,Optimizing Query Processing for Artificial Intelligence,"Emily Lane, Steven Flores",2014,NeurIPS,Artificial Intelligence,3
+PAPER_0361,Learning Neural Networks for Databases,"Willie Henry, Todd Reynolds",2014,SOSP,Databases,1
+PAPER_0457,Learning Neural Networks for Databases,"Dale Chan, Brittney Martin",2014,SIGCOMM,Databases,15
+PAPER_0760,Understanding Query Processing for Artificial Intelligence,"Matthew Guzman, Richard Reyes",2014,SIGCOMM,Artificial Intelligence,1
+PAPER_0436,Learning Graph Algorithms for Computer Networks,"Michael Blair, Amy Miller",2014,SIGCOMM,Computer Networks,14
+PAPER_0766,Optimizing Deep Learning for Theory,"Danielle Jones, Erica Glass",2014,SIGCOMM,Theory,6
+PAPER_0352,Analyzing Graph Algorithms for Systems,"Shannon Malone, James Tran",2014,FOCS,Systems,21
+PAPER_0568,Efficient Neural Networks for Machine Learning,"Michael Roberson, Bianca Knapp",2014,SIGCOMM,Machine Learning,7
+PAPER_0818,Optimizing Deep Learning for Artificial Intelligence,"Victoria Webb, Taylor Andersen",2014,CVPR,Artificial Intelligence,2
+PAPER_0780,Efficient Query Processing for Databases,"William Mason, Lori Johns",2014,SIGCOMM,Databases,1
+PAPER_0432,Learning Deep Learning for Artificial Intelligence,"Austin Baker, Antonio Mccormick",2014,NSDI,Artificial Intelligence,3
+PAPER_0820,Understanding Optimization for Systems,"Justin Stone, Katherine White",2014,SIGMOD,Systems,11
+PAPER_0643,Scaling Optimization for Computer Networks,"Carrie Valdez, Matthew Houston",2014,SOSP,Computer Networks,0
+PAPER_0397,Scaling Optimization for Databases,"Jerry Brown, Adam Taylor",2014,FOCS,Databases,2
+PAPER_0560,Learning Neural Networks for Systems,"Misty Garcia, David Hinton",2014,FOCS,Systems,0
+PAPER_0657,Analyzing Distributed Systems for Databases,"Marie Boyd, Andrew Moreno",2014,NeurIPS,Databases,1
+PAPER_0515,Learning Neural Networks for Theory,"Douglas Vasquez, Annette Melton",2014,NSDI,Theory,2
+PAPER_0499,Analyzing Distributed Systems for Systems,"Edgar Miller, Elizabeth Sanders",2014,SIGMOD,Systems,5
+PAPER_0218,Optimizing Distributed Systems for Theory,"Ralph Anderson, Christopher Guerra",2014,SOSP,Theory,9
+PAPER_0095,Efficient Neural Networks for Databases,"Debra Morton, Karen Graham",2014,SIGCOMM,Databases,2
+PAPER_0878,Improving Neural Networks for Computer Networks,"Alexis Rodriguez, Kevin Hernandez",2014,FOCS,Computer Networks,3
+PAPER_0197,Understanding Distributed Systems for Computer Networks,"Tamara Davis, Dana Chapman",2014,SIGCOMM,Computer Networks,4
+PAPER_0192,Efficient Deep Learning for Artificial Intelligence,"Aimee Turner, Chad Scott",2014,VLDB,Artificial Intelligence,13
+PAPER_0023,Improving Graph Algorithms for Artificial Intelligence,"John Pierce, Shane Henderson",2014,SIGCOMM,Artificial Intelligence,2
+PAPER_0068,Learning Graph Algorithms for Machine Learning,"Robert Potter, Courtney Gonzalez",2014,STOC,Machine Learning,7
+PAPER_0086,Optimizing Deep Learning for Databases,"Joshua Cooke, Matthew Harrington",2014,SIGCOMM,Databases,7
+PAPER_0282,Learning Graph Algorithms for Computer Networks,"Molly Watts, John Coffey",2014,SIGCOMM,Computer Networks,1
+PAPER_0990,Understanding Query Processing for Machine Learning,"Kim Arnold, Ashley Stevens",2014,STOC,Machine Learning,11
+PAPER_0982,Understanding Neural Networks for Artificial Intelligence,"Lori Alvarez, Barbara Hunt",2014,CVPR,Artificial Intelligence,2
+PAPER_0082,Understanding Graph Algorithms for Machine Learning,"Michael Powell, John Anderson",2014,VLDB,Machine Learning,3
+PAPER_0032,Efficient Neural Networks for Theory,"Jessica Callahan, Amber Kidd",2014,NeurIPS,Theory,5
+PAPER_0890,Efficient Optimization for Theory,"Daniel Campbell, Alexander Davis",2014,ICML,Theory,5
+PAPER_0930,Analyzing Query Processing for Systems,"Jaime Walker, John Zamora",2014,SIGMOD,Systems,2
+PAPER_0188,Improving Neural Networks for Databases,"Glen Wood, Paula Bradley",2014,SIGMOD,Databases,7
+PAPER_0136,Efficient Optimization for Machine Learning,"Jonathan Lawrence, Shelly Alexander",2014,VLDB,Machine Learning,2
+PAPER_0185,Optimizing Query Processing for Systems,"Allison Hickman, Debra White",2014,SOSP,Systems,5
+PAPER_0138,Learning Optimization for Computer Networks,"Wayne Morgan, Marie Christian",2014,VLDB,Computer Networks,0
+PAPER_0084,Learning Deep Learning for Systems,"Joel Williams, Daniel Murphy",2014,VLDB,Systems,1
+PAPER_0016,Scaling Query Processing for Computer Networks,"Tricia Valencia, Nathan Maldonado",2014,CVPR,Computer Networks,1
+PAPER_0967,Efficient Optimization for Computer Networks,"Brenda Pierce, James Randall",2014,NeurIPS,Computer Networks,3
+PAPER_0313,Improving Graph Algorithms for Machine Learning,"Amy Kelley, Laura Hernandez",2014,VLDB,Machine Learning,1
+PAPER_0321,Scaling Neural Networks for Computer Networks,"Joshua Rice, Courtney Smith",2014,ICML,Computer Networks,3
+PAPER_0995,Analyzing Query Processing for Systems,"Nicole Williams, Ricky Palmer",2014,VLDB,Systems,1
+PAPER_0205,Optimizing Neural Networks for Theory,"Angela Lin, Lisa Hunter",2014,FOCS,Theory,5
+PAPER_0909,Scaling Query Processing for Systems,"Anthony French, Bruce Roman",2014,CVPR,Systems,6
+PAPER_0210,Improving Query Processing for Artificial Intelligence,"George Harper, Maria Jones",2014,VLDB,Artificial Intelligence,1
+PAPER_0207,Learning Deep Learning for Systems,"Erica Alvarez, Antonio Garcia",2014,SIGMOD,Systems,1
+PAPER_0101,Efficient Optimization for Machine Learning,"Elizabeth Perkins, Joseph Coleman",2014,NeurIPS,Machine Learning,9
+PAPER_0867,Learning Distributed Systems for Machine Learning,"Christopher Hicks, Joanna Kelly",2014,SOSP,Machine Learning,9
+PAPER_0404,Analyzing Query Processing for Artificial Intelligence,"Patricia Young PhD, Heather Page",2015,CVPR,Artificial Intelligence,6
+PAPER_0742,Improving Query Processing for Artificial Intelligence,"Jacob Obrien, Timothy Clark",2015,NeurIPS,Artificial Intelligence,0
+PAPER_0455,Analyzing Neural Networks for Theory,"Keith Graham, Cynthia Green",2015,NSDI,Theory,3
+PAPER_0634,Understanding Distributed Systems for Databases,"Bernard Smith, Amanda Perkins",2015,STOC,Databases,10
+PAPER_0454,Understanding Optimization for Machine Learning,"William Miller, Casey Wilkins",2015,SOSP,Machine Learning,2
+PAPER_0253,Efficient Distributed Systems for Artificial Intelligence,"Brandon Fleming, Emma Reed",2015,NeurIPS,Artificial Intelligence,0
+PAPER_0232,Efficient Distributed Systems for Theory,"Jose Allen, Jeffrey Mendez",2015,SOSP,Theory,2
+PAPER_0557,Understanding Neural Networks for Systems,"Dennis Mills, Michael Phillips",2015,CVPR,Systems,14
+PAPER_0250,Understanding Optimization for Systems,"Jennifer Banks, Brian Fitzgerald",2015,NSDI,Systems,0
+PAPER_0396,Optimizing Optimization for Artificial Intelligence,"Maria Cooke, Katherine Taylor",2015,NSDI,Artificial Intelligence,6
+PAPER_0106,Optimizing Distributed Systems for Systems,"Melissa Martinez, Katherine Salas",2015,STOC,Systems,1
+PAPER_0490,Analyzing Neural Networks for Theory,"James Oconnor, Stacey Snyder",2015,VLDB,Theory,4
+PAPER_0641,Understanding Graph Algorithms for Machine Learning,"Terry Ward, Jesse Williams",2015,SIGMOD,Machine Learning,7
+PAPER_0912,Improving Optimization for Theory,"Michael Anderson, Anthony Parker",2015,FOCS,Theory,0
+PAPER_0736,Improving Distributed Systems for Databases,"Edward Baker, Aaron Little",2015,NeurIPS,Databases,10
+PAPER_0187,Scaling Distributed Systems for Databases,"Charles Schultz, Paul Lewis",2015,VLDB,Databases,10
+PAPER_0105,Efficient Neural Networks for Databases,"Christopher Smith, Denise Mccann",2015,VLDB,Databases,8
+PAPER_0831,Understanding Graph Algorithms for Artificial Intelligence,"Michele Edwards, Jason Crawford",2015,CVPR,Artificial Intelligence,4
+PAPER_0480,Optimizing Query Processing for Theory,"Erica Johnson, Sylvia Schroeder",2015,SOSP,Theory,8
+PAPER_0469,Analyzing Optimization for Computer Networks,"Amy Ramirez, Curtis Wilkerson",2015,VLDB,Computer Networks,3
+PAPER_0097,Efficient Distributed Systems for Theory,"John Bishop, Allen Rosales",2015,FOCS,Theory,0
+PAPER_0425,Learning Query Processing for Machine Learning,"Shannon Miller, Paul Lawrence",2015,NeurIPS,Machine Learning,8
+PAPER_0924,Understanding Deep Learning for Machine Learning,"Randy Hopkins, Cory Hogan",2015,NeurIPS,Machine Learning,6
+PAPER_0600,Understanding Distributed Systems for Computer Networks,"Sheila Greer, Michele Holland",2015,NSDI,Computer Networks,1
+PAPER_0229,Analyzing Neural Networks for Databases,"Aaron Miller, Ruben Dunn",2015,NSDI,Databases,1
+PAPER_0113,Learning Optimization for Computer Networks,"Kirk Carter, Michael Warner",2015,SIGCOMM,Computer Networks,4
+PAPER_0247,Optimizing Graph Algorithms for Databases,"Meghan Cisneros, Lawrence Harrington",2015,NSDI,Databases,0
+PAPER_0415,Optimizing Distributed Systems for Systems,"Mr. Michael Williams, Richard Stevens",2015,SOSP,Systems,5
+PAPER_0460,Learning Optimization for Computer Networks,"Russell Murphy, David Kelly",2015,SIGCOMM,Computer Networks,12
+PAPER_0626,Learning Distributed Systems for Systems,"Christopher Marsh, Sarah Randolph",2015,SIGCOMM,Systems,1
+PAPER_0441,Scaling Neural Networks for Databases,"Laura Jones, Ian Porter",2015,SIGCOMM,Databases,2
+PAPER_0124,Efficient Deep Learning for Artificial Intelligence,"Jose Travis, Kimberly Gutierrez",2015,VLDB,Artificial Intelligence,1
+PAPER_0466,Optimizing Neural Networks for Computer Networks,"Joel Jackson, Samantha Foster",2015,FOCS,Computer Networks,3
+PAPER_0189,Scaling Graph Algorithms for Artificial Intelligence,"Anthony Moore, Megan Nelson",2015,CVPR,Artificial Intelligence,1
+PAPER_0832,Analyzing Neural Networks for Machine Learning,"Jesse Sampson, Eric Rodriguez",2015,FOCS,Machine Learning,0
+PAPER_0953,Efficient Neural Networks for Systems,"Donna Frye, Donald Terry",2015,NeurIPS,Systems,11
+PAPER_0615,Optimizing Optimization for Theory,"Maria Case, Brittany Stevens",2015,SIGCOMM,Theory,9
+PAPER_0179,Analyzing Query Processing for Databases,"Christian Leblanc, Ronald Davis",2015,FOCS,Databases,0
+PAPER_0357,Learning Query Processing for Computer Networks,"Jennifer Jones, David Davenport",2015,FOCS,Computer Networks,0
+PAPER_0848,Efficient Optimization for Artificial Intelligence,"Michael Ortega, Sonya Chavez",2015,NSDI,Artificial Intelligence,3
+PAPER_0686,Learning Graph Algorithms for Theory,"John Oliver, William Prince PhD",2015,FOCS,Theory,5
+PAPER_0723,Analyzing Distributed Systems for Databases,"John Lee, Ruth Clayton",2015,SIGMOD,Databases,2
+PAPER_0107,Learning Query Processing for Artificial Intelligence,"Julie Alexander, Anthony Everett",2015,CVPR,Artificial Intelligence,9
+PAPER_0292,Scaling Optimization for Systems,"Jamie Baird, Tina Ballard",2015,VLDB,Systems,2
+PAPER_0017,Improving Optimization for Databases,"Debra Davidson, Jeffrey Chavez",2015,VLDB,Databases,1
+PAPER_0300,Scaling Optimization for Systems,"Casey Gillespie, Jennifer Simpson DVM",2015,STOC,Systems,3
+PAPER_0008,Improving Deep Learning for Databases,"Holly Wood, Derek Zuniga",2015,SIGCOMM,Databases,0
+PAPER_0886,Analyzing Deep Learning for Computer Networks,"Tina Reynolds, Shannon Rogers",2015,ICML,Computer Networks,3
+PAPER_0858,Analyzing Deep Learning for Computer Networks,"Jean Lane, Michael Stewart",2015,NeurIPS,Computer Networks,8
+PAPER_0700,Understanding Query Processing for Machine Learning,"Dr. Steve James, Mark Thomas",2015,VLDB,Machine Learning,10
+PAPER_0517,Understanding Neural Networks for Artificial Intelligence,"Chelsea Lewis, Natalie Malone",2015,FOCS,Artificial Intelligence,8
+PAPER_0332,Analyzing Query Processing for Systems,"Renee Melendez, Tracy Grant",2015,CVPR,Systems,1
+PAPER_0861,Learning Graph Algorithms for Computer Networks,"Joshua Brown, Samantha Howard",2015,SIGCOMM,Computer Networks,3
+PAPER_0866,Optimizing Neural Networks for Computer Networks,"Angela May MD, Richard Munoz",2015,VLDB,Computer Networks,9
+PAPER_0316,Improving Query Processing for Artificial Intelligence,"Robert Cummings, Robert Reese",2015,ICML,Artificial Intelligence,0
+PAPER_0155,Analyzing Distributed Systems for Computer Networks,"Dr. Paul Morgan, Victor Taylor",2015,VLDB,Computer Networks,1
+PAPER_0324,Improving Neural Networks for Theory,"Jennifer Miranda, Alexis Harris",2015,CVPR,Theory,9
+PAPER_0527,Understanding Graph Algorithms for Machine Learning,"Maria Coleman, Gregory King",2015,VLDB,Machine Learning,2
+PAPER_0699,Scaling Deep Learning for Theory,"Mariah Thompson, Heather Nunez",2015,SOSP,Theory,1
+PAPER_0887,Improving Neural Networks for Theory,"Brett Pena, Raymond Curry",2015,VLDB,Theory,4
+PAPER_0551,Scaling Query Processing for Computer Networks,"Nicholas Lawrence, Jacob Santos",2015,SOSP,Computer Networks,2
+PAPER_0542,Understanding Graph Algorithms for Machine Learning,"Eugene Baldwin, Katherine Welch",2015,SIGCOMM,Machine Learning,2
+PAPER_0541,Understanding Graph Algorithms for Systems,"Brenda Gonzalez, Keith Knox",2015,NSDI,Systems,3
+PAPER_0981,Efficient Query Processing for Machine Learning,"Zachary Jones, Lauren Cunningham",2015,NeurIPS,Machine Learning,1
+PAPER_0495,Learning Neural Networks for Theory,"Carmen Preston, Brian Harris",2015,NeurIPS,Theory,1
+PAPER_0843,Analyzing Graph Algorithms for Machine Learning,"Anthony Simmons, Kyle Watkins",2015,VLDB,Machine Learning,1
+PAPER_0671,Efficient Optimization for Computer Networks,"Regina Mitchell, Kyle Black",2015,CVPR,Computer Networks,8
+PAPER_0547,Analyzing Graph Algorithms for Computer Networks,"Michael Cooper, James Chapman",2015,VLDB,Computer Networks,10
+PAPER_0264,Understanding Deep Learning for Databases,"Kristy Bryan, Angel May",2015,SIGMOD,Databases,3
+PAPER_0658,Understanding Graph Algorithms for Computer Networks,"Robert Clarke, Kevin Figueroa",2015,SIGMOD,Computer Networks,0
+PAPER_0842,Optimizing Distributed Systems for Artificial Intelligence,"Gina Wallace, John Lowe",2015,ICML,Artificial Intelligence,1
+PAPER_0893,Scaling Query Processing for Systems,"Stephanie Dominguez, John Mayer",2015,FOCS,Systems,5
+PAPER_0056,Understanding Distributed Systems for Computer Networks,"Julia Torres, Crystal Johnson",2015,ICML,Computer Networks,0
+PAPER_0373,Learning Graph Algorithms for Machine Learning,"Michael Henry, Dana Bennett",2015,NeurIPS,Machine Learning,1
+PAPER_0796,Scaling Optimization for Machine Learning,"Logan Newton, Kelly Liu",2016,CVPR,Machine Learning,0
+PAPER_0109,Scaling Query Processing for Databases,"Justin Torres, Bailey Duran DDS",2016,NSDI,Databases,8
+PAPER_0938,Analyzing Distributed Systems for Machine Learning,"John Mack, Joseph Mendoza",2016,SIGCOMM,Machine Learning,0
+PAPER_0209,Scaling Graph Algorithms for Computer Networks,"Jeffrey Mills, Jake Campbell",2016,SOSP,Computer Networks,3
+PAPER_0584,Optimizing Distributed Systems for Systems,"Timothy Monroe, Patricia Hayes",2016,STOC,Systems,6
+PAPER_0142,Analyzing Graph Algorithms for Computer Networks,"Stephanie Williams, Elaine Brooks",2016,SOSP,Computer Networks,4
+PAPER_0929,Optimizing Optimization for Systems,"Erika Maxwell, Brent Rojas",2016,STOC,Systems,5
+PAPER_0531,Analyzing Optimization for Theory,"Stephanie Evans, Ralph Yoder",2016,ICML,Theory,6
+PAPER_0549,Efficient Query Processing for Computer Networks,"Stephen Cowan, Steven Howard",2016,CVPR,Computer Networks,2
+PAPER_0116,Analyzing Graph Algorithms for Systems,"Christopher Parker, Laura Roberts",2016,CVPR,Systems,0
+PAPER_0165,Improving Neural Networks for Systems,"Vanessa Howard, Colton Martinez",2016,FOCS,Systems,0
+PAPER_0576,Understanding Query Processing for Machine Learning,"Jillian Wilson, Matthew Garcia MD",2016,SIGCOMM,Machine Learning,0
+PAPER_0512,Understanding Deep Learning for Theory,"James Washington, Amanda Hill",2016,SIGMOD,Theory,0
+PAPER_0574,Learning Deep Learning for Systems,"John Allen, Amber Walker",2016,CVPR,Systems,0
+PAPER_0174,Optimizing Query Processing for Systems,"James Parks, Theodore Jones Jr.",2016,SIGCOMM,Systems,1
+PAPER_0538,Improving Distributed Systems for Systems,"Elizabeth French, David Carter",2016,STOC,Systems,0
+PAPER_0127,Optimizing Deep Learning for Systems,"Cynthia Moore, Kristen Davis",2016,NSDI,Systems,3
+PAPER_0145,Learning Query Processing for Computer Networks,"David Smith, Stephanie Byrd",2016,VLDB,Computer Networks,1
+PAPER_0954,Understanding Graph Algorithms for Theory,"Shaun Meyer DDS, Wayne Weaver",2016,SIGCOMM,Theory,2
+PAPER_0171,Scaling Distributed Systems for Databases,"Anthony Harmon, Nichole Alvarez",2016,CVPR,Databases,1
+PAPER_0502,Understanding Deep Learning for Computer Networks,"Mary Miller, Joshua Arellano",2016,SIGCOMM,Computer Networks,0
+PAPER_0947,Learning Graph Algorithms for Systems,"Justin Jones, Christine Zavala",2016,FOCS,Systems,4
+PAPER_0785,Scaling Deep Learning for Machine Learning,"Ellen Thornton, Brandy Forbes",2016,VLDB,Machine Learning,1
+PAPER_0172,Scaling Graph Algorithms for Machine Learning,"Kayla Rodriguez, Theresa Williams",2016,VLDB,Machine Learning,1
+PAPER_0143,Improving Distributed Systems for Artificial Intelligence,"Joseph Knight, Carolyn Miller",2016,NSDI,Artificial Intelligence,0
+PAPER_0120,Optimizing Optimization for Theory,"Andrew Avila, Matthew Moon",2016,SIGCOMM,Theory,0
+PAPER_0154,Improving Distributed Systems for Databases,"Kiara Mcintyre, Dawn Summers",2016,SIGCOMM,Databases,0
+PAPER_0811,Understanding Query Processing for Theory,"Lisa Grant, Amber Hernandez",2016,STOC,Theory,4
+PAPER_0638,Optimizing Deep Learning for Artificial Intelligence,"Renee Mendez, Jose Griffin",2016,CVPR,Artificial Intelligence,7
+PAPER_0255,Improving Neural Networks for Systems,"Rebecca Hicks, Curtis Taylor",2016,SOSP,Systems,1
+PAPER_0077,Scaling Optimization for Machine Learning,"Brenda Hall, Michelle Brown",2016,VLDB,Machine Learning,2
+PAPER_0394,Efficient Query Processing for Computer Networks,"Cesar Wilson, Clayton Steele",2016,FOCS,Computer Networks,3
+PAPER_0060,Analyzing Distributed Systems for Machine Learning,"Larry Dixon, Kenneth Scott",2016,SIGMOD,Machine Learning,4
+PAPER_0058,Analyzing Neural Networks for Systems,"William Herrera, Ashley Waller",2016,SIGMOD,Systems,3
+PAPER_0974,Efficient Graph Algorithms for Machine Learning,"Steven Taylor, Angelica Clark",2016,FOCS,Machine Learning,2
+PAPER_0661,Understanding Graph Algorithms for Computer Networks,"Laura Wilson, Matthew Watts",2016,SOSP,Computer Networks,2
+PAPER_0045,Optimizing Optimization for Machine Learning,"Matthew Mcmillan, Brian Rodriguez",2016,SIGMOD,Machine Learning,0
+PAPER_0372,Scaling Query Processing for Databases,"Travis Harris, Vincent Novak",2016,SIGMOD,Databases,3
+PAPER_0371,Understanding Graph Algorithms for Theory,"George Ochoa, Valerie Taylor",2016,NeurIPS,Theory,10
+PAPER_0367,Understanding Optimization for Theory,"Steven Stein, Laura Jackson",2016,NSDI,Theory,3
+PAPER_0365,Learning Distributed Systems for Systems,"Jerry Peters, Alexander Gomez",2016,ICML,Systems,1
+PAPER_0031,Optimizing Distributed Systems for Computer Networks,"Connor West, Donald Wright",2016,STOC,Computer Networks,2
+PAPER_0356,Improving Graph Algorithms for Databases,"Timothy Edwards, Laurie Goodwin",2016,NeurIPS,Databases,9
+PAPER_0351,Analyzing Deep Learning for Computer Networks,"Karl Branch, Michael Abbott",2016,SIGCOMM,Computer Networks,0
+PAPER_0989,Efficient Query Processing for Computer Networks,"Daniel Lopez, Lisa Guerra",2016,SOSP,Computer Networks,1
+PAPER_0301,Scaling Optimization for Theory,"Tammy Mcdowell, Keith Rodriguez",2016,CVPR,Theory,3
+PAPER_0337,Efficient Optimization for Databases,"Zachary Mendoza, Larry Harris",2016,NSDI,Databases,2
+PAPER_0006,Understanding Graph Algorithms for Machine Learning,"Lisa Hensley, Michele Williams",2016,VLDB,Machine Learning,8
+PAPER_0331,Learning Query Processing for Systems,"James Webster, Samuel Turner",2016,NSDI,Systems,1
+PAPER_0330,Efficient Distributed Systems for Databases,"William David DDS, Emma Butler",2016,NSDI,Databases,1
+PAPER_0003,Learning Neural Networks for Artificial Intelligence,"Abigail Shaffer, Gina Moore",2016,SIGMOD,Artificial Intelligence,0
+PAPER_0739,Learning Query Processing for Theory,"Lisa Morris, Ashley Mills",2016,SIGCOMM,Theory,1
+PAPER_0251,Efficient Optimization for Systems,"Mr. Justin Green III, Zachary Mitchell",2016,CVPR,Systems,6
+PAPER_0258,Scaling Optimization for Databases,"William Day, Michael Cooper",2016,SOSP,Databases,0
+PAPER_0744,Optimizing Deep Learning for Computer Networks,"Jacob Erickson, Deborah Williams",2016,FOCS,Computer Networks,1
+PAPER_0961,Understanding Graph Algorithms for Systems,"Brittany Young, Eugene Martinez",2016,FOCS,Systems,1
+PAPER_0227,Understanding Query Processing for Systems,"Alfred Galvan, Marie Moody",2016,NSDI,Systems,10
+PAPER_0789,Learning Optimization for Systems,"Denise Maxwell, Cody Farmer",2016,NeurIPS,Systems,3
+PAPER_0599,Efficient Deep Learning for Machine Learning,"Emily Arnold, David Oliver",2016,NSDI,Machine Learning,1
+PAPER_0816,Understanding Neural Networks for Systems,"Joshua Carter, Michael Hill",2016,STOC,Systems,1
+PAPER_0240,Understanding Deep Learning for Computer Networks,"Dawn Mullins, Howard Norman",2016,SOSP,Computer Networks,8
+PAPER_0911,Learning Deep Learning for Theory,"Amanda Thomas, Kaitlin Hardin",2016,FOCS,Theory,2
+PAPER_0603,Improving Optimization for Theory,"Justin Anderson, Dawn Rivera",2016,SIGMOD,Theory,0
+PAPER_0102,Efficient Distributed Systems for Artificial Intelligence,"Erin Warner, David Martinez",2016,SIGMOD,Artificial Intelligence,0
+PAPER_0621,Analyzing Distributed Systems for Machine Learning,"Brandy Myers, Kimberly Choi",2016,CVPR,Machine Learning,4
+PAPER_0745,Improving Distributed Systems for Computer Networks,"Eric Blackburn, Anne Hardy",2016,STOC,Computer Networks,1
+PAPER_0597,Scaling Neural Networks for Databases,"Sharon Newton, Cynthia Mueller",2016,STOC,Databases,9
+PAPER_0693,Analyzing Query Processing for Artificial Intelligence,"Crystal Garcia, David Reynolds",2017,SIGMOD,Artificial Intelligence,2
+PAPER_0752,Learning Graph Algorithms for Machine Learning,"James Barber, Ms. Kelly Holder",2017,ICML,Machine Learning,0
+PAPER_0148,Analyzing Distributed Systems for Machine Learning,"Laura Haney, William Barrett",2017,SOSP,Machine Learning,6
+PAPER_0593,Optimizing Distributed Systems for Machine Learning,"Jennifer Adkins, Donna Boone",2017,SOSP,Machine Learning,1
+PAPER_0529,Optimizing Query Processing for Systems,"Sarah Brooks, Lisa Evans",2017,SOSP,Systems,1
+PAPER_0986,Scaling Deep Learning for Machine Learning,"Paul Stephens, Samantha Cohen",2017,FOCS,Machine Learning,1
+PAPER_0592,Optimizing Distributed Systems for Artificial Intelligence,"Erica Wilson, John Duncan",2017,ICML,Artificial Intelligence,0
+PAPER_0706,Efficient Optimization for Databases,"Kimberly Johnson, Phillip Miller",2017,NeurIPS,Databases,3
+PAPER_0725,Scaling Distributed Systems for Systems,"Joel Wise, Vickie Kennedy",2017,SIGCOMM,Systems,2
+PAPER_0534,Optimizing Optimization for Machine Learning,"Laura Lee, Courtney Nichols",2017,FOCS,Machine Learning,0
+PAPER_0575,Improving Neural Networks for Databases,"Jennifer Young, Robert West",2017,VLDB,Databases,1
+PAPER_0040,Learning Query Processing for Artificial Intelligence,"Kelly Donovan, Mike Allen",2017,VLDB,Artificial Intelligence,0
+PAPER_0079,Optimizing Neural Networks for Theory,"Melissa Gates, Jamie Smith",2017,NeurIPS,Theory,3
+PAPER_0128,Improving Deep Learning for Computer Networks,"Susan Murray MD, Kathleen Moran",2017,ICML,Computer Networks,2
+PAPER_0559,Improving Query Processing for Systems,"Susan Conley, Brittany Davis",2017,SIGCOMM,Systems,1
+PAPER_0135,Scaling Distributed Systems for Machine Learning,"Jasmin Alvarado, Veronica Simpson",2017,SOSP,Machine Learning,6
+PAPER_0121,Understanding Optimization for Computer Networks,"Kevin Walters, Brandon Bailey MD",2017,SIGMOD,Computer Networks,0
+PAPER_0587,Scaling Query Processing for Theory,"Kyle Andrade, Janice Petty",2017,NeurIPS,Theory,0
+PAPER_0747,Improving Deep Learning for Databases,"Jennifer Garcia, Heather Ellis",2017,SIGCOMM,Databases,2
+PAPER_0642,Scaling Optimization for Theory,"Mrs. Michele Boyd, Sandy Baker",2017,SIGCOMM,Theory,2
+PAPER_0644,Scaling Query Processing for Machine Learning,"Jamie Solomon, Heather Parrish",2017,CVPR,Machine Learning,0
+PAPER_0064,Efficient Distributed Systems for Machine Learning,"Cameron Fisher, Megan Orr",2017,ICML,Machine Learning,0
+PAPER_0088,Efficient Neural Networks for Databases,"Michael Elliott, Michael Wang",2017,NeurIPS,Databases,1
+PAPER_0772,Optimizing Optimization for Machine Learning,"Joshua Harris, Deanna Webb",2017,VLDB,Machine Learning,2
+PAPER_0047,Understanding Neural Networks for Theory,"John Whitehead, Anna Henderson",2017,SIGMOD,Theory,4
+PAPER_0962,Improving Query Processing for Artificial Intelligence,"Cody Hart, Evan Cooper",2017,NSDI,Artificial Intelligence,3
+PAPER_0730,Efficient Distributed Systems for Machine Learning,"Jacqueline Davis, Brandon Montgomery",2017,CVPR,Machine Learning,2
+PAPER_0607,Improving Query Processing for Databases,"Anna Walker, Gary Ward",2017,SIGMOD,Databases,0
+PAPER_0078,Efficient Neural Networks for Databases,"Joshua Perry, Jason Stein",2017,ICML,Databases,2
+PAPER_0605,Scaling Graph Algorithms for Systems,"Mary Henry, Heather Bowers",2017,NSDI,Systems,0
+PAPER_0322,Understanding Optimization for Computer Networks,"Edwin Nunez, Kim Morrow",2017,NeurIPS,Computer Networks,1
+PAPER_0937,Analyzing Neural Networks for Systems,"Leslie Hernandez, Abigail Baird",2017,STOC,Systems,0
+PAPER_0238,Scaling Deep Learning for Artificial Intelligence,"Robin Brown, Judith Carter",2017,SOSP,Artificial Intelligence,7
+PAPER_0471,Understanding Graph Algorithms for Theory,"Joshua Washington, Kathryn Price",2017,NeurIPS,Theory,4
+PAPER_0468,Optimizing Deep Learning for Artificial Intelligence,"Amanda Harvey, Edward Jenkins",2017,STOC,Artificial Intelligence,4
+PAPER_0204,Analyzing Graph Algorithms for Computer Networks,"Anthony Romero, Jesse Brown",2017,NSDI,Computer Networks,2
+PAPER_0916,Analyzing Deep Learning for Artificial Intelligence,"Pamela Watkins, Bryan Thomas",2017,SIGMOD,Artificial Intelligence,0
+PAPER_0217,Analyzing Optimization for Systems,"Ashley Wise, Sophia Johnson",2017,NSDI,Systems,1
+PAPER_0225,Understanding Query Processing for Databases,"Brittany Kim, Courtney Hayes",2017,SIGCOMM,Databases,1
+PAPER_0231,Learning Deep Learning for Computer Networks,"Riley Bryant, Taylor Carlson",2017,STOC,Computer Networks,3
+PAPER_0822,Optimizing Neural Networks for Theory,"Ryan Marsh, Mrs. Felicia Castro DDS",2017,VLDB,Theory,1
+PAPER_0248,Efficient Deep Learning for Databases,"Austin Osborne, James Bradley",2017,SIGMOD,Databases,0
+PAPER_0252,Improving Graph Algorithms for Artificial Intelligence,"Katherine Martinez, Jodi Roach",2017,FOCS,Artificial Intelligence,0
+PAPER_0390,Efficient Query Processing for Artificial Intelligence,"Christine Goodwin, Amy Garcia",2017,NeurIPS,Artificial Intelligence,1
+PAPER_0388,Scaling Deep Learning for Theory,"Tina Hall, Cody Davidson",2017,SIGCOMM,Theory,0
+PAPER_0262,Scaling Query Processing for Machine Learning,"Krista Martinez, Joseph Shaw",2017,ICML,Machine Learning,4
+PAPER_0384,Learning Neural Networks for Computer Networks,"Jason Nixon, Todd Thomas",2017,SIGCOMM,Computer Networks,2
+PAPER_0269,Scaling Neural Networks for Databases,"Emma Owens, David Davis",2017,SOSP,Databases,0
+PAPER_0366,Efficient Query Processing for Artificial Intelligence,"Kyle Nguyen, Edgar Hughes",2017,FOCS,Artificial Intelligence,3
+PAPER_0358,Scaling Query Processing for Theory,"Steven Rivera, Brenda Hinton",2017,ICML,Theory,0
+PAPER_0880,Optimizing Distributed Systems for Computer Networks,"Grace Miller, Timothy Moore",2017,ICML,Computer Networks,0
+PAPER_0876,Understanding Optimization for Artificial Intelligence,"Anthony Mooney, Lori Mitchell",2017,NSDI,Artificial Intelligence,4
+PAPER_0869,Efficient Deep Learning for Artificial Intelligence,"Joshua Richardson, Laura Bush",2017,NeurIPS,Artificial Intelligence,1
+PAPER_0323,Understanding Neural Networks for Systems,"Gregory Hill, Molly Rodriguez",2017,NeurIPS,Systems,0
+PAPER_0485,Scaling Graph Algorithms for Computer Networks,"Nicholas Rush, Jenna Gamble",2017,SIGCOMM,Computer Networks,1
+PAPER_0182,Efficient Deep Learning for Theory,"Tracy Burke, Kenneth Lewis",2017,SOSP,Theory,6
+PAPER_0710,Understanding Graph Algorithms for Theory,"Wayne Wolfe, Kyle Welch",2017,NSDI,Theory,1
+PAPER_0506,Analyzing Distributed Systems for Artificial Intelligence,"Peter Thompson, Dr. Rhonda Martinez",2017,SIGMOD,Artificial Intelligence,0
+PAPER_0514,Efficient Optimization for Theory,"Patrick Mccall, Alicia Roth",2017,SOSP,Theory,0
+PAPER_0511,Understanding Neural Networks for Databases,"Kristine Garcia, Joseph Cooper",2017,NeurIPS,Databases,0
+PAPER_0178,Improving Distributed Systems for Databases,"Jesse Perry, Jeffery Ortega",2017,SIGMOD,Databases,4
+PAPER_0940,Improving Query Processing for Databases,"Tiffany Anderson, Matthew Davis",2017,FOCS,Databases,0
+PAPER_0934,Learning Neural Networks for Machine Learning,"Rachel Little, Carolyn Cordova",2017,SIGMOD,Machine Learning,0
+PAPER_0636,Understanding Neural Networks for Computer Networks,"Reginald Diaz, Raymond Quinn",2018,SOSP,Computer Networks,2
+PAPER_0401,Scaling Query Processing for Computer Networks,"Reginald Morrow, Rodney Williams",2018,CVPR,Computer Networks,2
+PAPER_0829,Analyzing Optimization for Artificial Intelligence,"Heather Montes, Andre Terrell",2018,FOCS,Artificial Intelligence,1
+PAPER_0414,Analyzing Distributed Systems for Machine Learning,"Derrick Clayton, Kenneth Knight",2018,SIGMOD,Machine Learning,6
+PAPER_0624,Understanding Graph Algorithms for Computer Networks,"Theresa Torres, Stephanie Cooper",2018,STOC,Computer Networks,1
+PAPER_0417,Improving Deep Learning for Computer Networks,"Bonnie Santos, Timothy Hill",2018,FOCS,Computer Networks,1
+PAPER_0242,Improving Neural Networks for Systems,"Jasmine Beltran, Jonathan Glass MD",2018,VLDB,Systems,7
+PAPER_0241,Understanding Deep Learning for Machine Learning,"Evelyn Martinez, Steve Paul",2018,FOCS,Machine Learning,2
+PAPER_0619,Learning Query Processing for Computer Networks,"Angel Reilly, Richard Turner",2018,NSDI,Computer Networks,1
+PAPER_0618,Scaling Deep Learning for Theory,"Kimberly May, Nicole Richards",2018,NSDI,Theory,3
+PAPER_0092,Learning Neural Networks for Artificial Intelligence,"Lindsay Martinez, Dr. Hannah Patterson",2018,CVPR,Artificial Intelligence,9
+PAPER_0614,Improving Optimization for Databases,"Jessica Garcia, Michele Cherry",2018,FOCS,Databases,1
+PAPER_0093,Efficient Query Processing for Artificial Intelligence,"Jonathan Peterson, Samantha Garcia",2018,FOCS,Artificial Intelligence,1
+PAPER_0094,Understanding Deep Learning for Machine Learning,"Madison Poole, Jessica Gross",2018,ICML,Machine Learning,2
+PAPER_0424,Improving Distributed Systems for Databases,"Jessica Bowen, Brittany Jenkins",2018,NeurIPS,Databases,3
+PAPER_0237,Learning Deep Learning for Computer Networks,"Robin Thompson, Julie Dominguez",2018,NeurIPS,Computer Networks,1
+PAPER_0750,Scaling Distributed Systems for Theory,"Jacob Duran, Nicholas Franklin",2018,NSDI,Theory,1
+PAPER_0606,Efficient Deep Learning for Computer Networks,"Daniel White, Jonathan Perry",2018,SIGMOD,Computer Networks,0
+PAPER_0254,Learning Optimization for Computer Networks,"Joshua Vance, Michelle Ho",2018,CVPR,Computer Networks,1
+PAPER_0896,Improving Distributed Systems for Databases,"Tyler Baker, John Mcfarland",2018,ICML,Databases,1
+PAPER_0493,Improving Graph Algorithms for Systems,"Angela Jackson, Nicholas Payne",2018,FOCS,Systems,1
+PAPER_0945,Efficient Distributed Systems for Systems,"Angela Gilmore, Amy Dougherty",2018,FOCS,Systems,2
+PAPER_0522,Efficient Deep Learning for Databases,"Cassandra Harrell, Hannah Martin",2018,SIGMOD,Databases,0
+PAPER_0319,Learning Distributed Systems for Theory,"Maria Fisher, Janet Kane DVM",2018,STOC,Theory,4
+PAPER_0712,Efficient Query Processing for Artificial Intelligence,"Regina Ramos, David Torres",2018,STOC,Artificial Intelligence,2
+PAPER_0868,Optimizing Deep Learning for Systems,"Larry Lane, Cynthia Shaw",2018,NeurIPS,Systems,1
+PAPER_0336,Analyzing Optimization for Theory,"Felicia Krueger, Timothy Hayden",2018,NeurIPS,Theory,0
+PAPER_0685,Learning Neural Networks for Computer Networks,"Megan Alvarado, Pamela Weaver",2018,NeurIPS,Computer Networks,2
+PAPER_0711,Efficient Optimization for Theory,"Kristy Mills, Emily Reed",2018,NSDI,Theory,2
+PAPER_0724,Analyzing Distributed Systems for Computer Networks,"Randy Wright, Jessica Rojas",2018,NeurIPS,Computer Networks,1
+PAPER_0026,Scaling Graph Algorithms for Databases,"Crystal Robinson, Mark Perez",2018,NSDI,Databases,0
+PAPER_0518,Analyzing Graph Algorithms for Machine Learning,"Samantha Robertson, Eric Hunter",2018,VLDB,Machine Learning,2
+PAPER_0363,Improving Graph Algorithms for Systems,"Christian Dawson, Nancy Stewart",2018,STOC,Systems,0
+PAPER_0978,Scaling Neural Networks for Computer Networks,"Sandra Torres, Julie Johnson",2018,ICML,Computer Networks,0
+PAPER_0729,Analyzing Graph Algorithms for Machine Learning,"Richard Smith, Richard Alvarez",2018,NSDI,Machine Learning,0
+PAPER_0374,Improving Query Processing for Theory,"Jenna Wilson, Leslie Gardner",2018,SIGCOMM,Theory,1
+PAPER_0044,Analyzing Graph Algorithms for Machine Learning,"Lisa Archer, Aimee Montoya",2018,FOCS,Machine Learning,0
+PAPER_0049,Optimizing Deep Learning for Machine Learning,"Jessica Smith, Stephen Mckee",2018,ICML,Machine Learning,1
+PAPER_0052,Analyzing Optimization for Machine Learning,"Richard Henson, Marc Moore",2018,SOSP,Machine Learning,1
+PAPER_0839,Learning Deep Learning for Systems,"Donald Flores, Bruce Hernandez",2018,SIGMOD,Systems,7
+PAPER_0265,Optimizing Optimization for Computer Networks,"Marilyn Wang, Mark Jimenez",2018,CVPR,Computer Networks,1
+PAPER_0654,Learning Graph Algorithms for Databases,"Dale Heath, Jennifer Hernandez",2018,NSDI,Databases,4
+PAPER_0650,Analyzing Neural Networks for Computer Networks,"Kristy Smith, Mary Campbell",2018,FOCS,Computer Networks,0
+PAPER_0431,Learning Query Processing for Computer Networks,"Holly Vega, Tiffany Townsend",2018,SIGMOD,Computer Networks,0
+PAPER_0391,Improving Neural Networks for Systems,"Chelsea Nguyen, Dennis Huffman",2018,SIGMOD,Systems,0
+PAPER_0080,Optimizing Query Processing for Machine Learning,"Paul Castaneda, Jennifer Adkins",2018,CVPR,Machine Learning,3
+PAPER_0817,Improving Query Processing for Theory,"Kelly Dominguez, Ashley Blair",2018,NeurIPS,Theory,0
+PAPER_0925,Analyzing Graph Algorithms for Artificial Intelligence,"Tracy Wells, Michael Williams",2018,FOCS,Artificial Intelligence,1
+PAPER_0545,Improving Query Processing for Databases,"Vincent Reyes, Curtis Watson",2018,VLDB,Databases,3
+PAPER_0567,Improving Graph Algorithms for Computer Networks,"Rebekah Gregory, James Howard",2018,SOSP,Computer Networks,2
+PAPER_0463,Scaling Deep Learning for Systems,"Vickie Anderson, Jacqueline Mccoy",2018,ICML,Systems,4
+PAPER_0115,Scaling Distributed Systems for Databases,"Jessica Stephens, Susan Serrano",2018,SIGCOMM,Databases,1
+PAPER_0122,Efficient Optimization for Computer Networks,"Shannon Rivera, Donna Landry",2018,CVPR,Computer Networks,3
+PAPER_0477,Analyzing Deep Learning for Databases,"Kristy Hart, William Keith",2018,CVPR,Databases,2
+PAPER_0483,Efficient Distributed Systems for Computer Networks,"Marie Thompson, Melissa Mcfarland",2018,FOCS,Computer Networks,3
+PAPER_0131,Efficient Neural Networks for Machine Learning,"Timothy Romero, Diane Evans",2018,SOSP,Machine Learning,1
+PAPER_0543,Scaling Optimization for Databases,"Mark Smith, Philip Jackson",2018,VLDB,Databases,0
+PAPER_0810,Analyzing Query Processing for Artificial Intelligence,"Karen Ortiz, Kyle Sanchez",2018,CVPR,Artificial Intelligence,1
+PAPER_0186,Analyzing Distributed Systems for Theory,"Ellen Morgan, Sergio Knight",2018,STOC,Theory,4
+PAPER_0759,Understanding Neural Networks for Machine Learning,"Hannah Montoya, Sean Kane",2018,SIGMOD,Machine Learning,5
+PAPER_0756,Optimizing Neural Networks for Artificial Intelligence,"Anna Ross, Morgan Cummings",2018,VLDB,Artificial Intelligence,0
+PAPER_0449,Efficient Graph Algorithms for Computer Networks,"Kevin Snyder, Christie Mccullough",2018,SOSP,Computer Networks,1
+PAPER_0819,Understanding Graph Algorithms for Databases,"Lee Stewart, Whitney Gomez",2018,NeurIPS,Databases,0
+PAPER_0439,Optimizing Neural Networks for Theory,"Michelle Jackson, Richard Adams",2018,NSDI,Theory,0
+PAPER_0505,Learning Query Processing for Theory,"Kathryn Lester, Megan Oliver",2018,SIGMOD,Theory,0
+PAPER_0438,Learning Graph Algorithms for Databases,"Michael Miles, Troy Mills",2018,STOC,Databases,3
+PAPER_0223,Understanding Query Processing for Systems,"Brenda Wright, Shelly Spencer",2018,CVPR,Systems,1
+PAPER_0781,Improving Graph Algorithms for Theory,"Robin Johnson, Diana Hernandez",2018,SOSP,Theory,1
+PAPER_0667,Learning Deep Learning for Systems,"Melissa Mann, Vincent Smith",2019,SIGCOMM,Systems,1
+PAPER_0377,Efficient Optimization for Machine Learning,"Dana Hopkins, Rachel Jones",2019,NeurIPS,Machine Learning,2
+PAPER_0533,Scaling Neural Networks for Machine Learning,"Yolanda Green, James Johnson",2019,FOCS,Machine Learning,3
+PAPER_0311,Efficient Deep Learning for Machine Learning,"Kaitlin Medina, Colleen Wright",2019,SIGCOMM,Machine Learning,1
+PAPER_0295,Analyzing Graph Algorithms for Theory,"Laurie Sanchez, Kiara Little",2019,SIGMOD,Theory,1
+PAPER_0498,Learning Distributed Systems for Systems,"Edward Stanley, Christina Johnson",2019,STOC,Systems,0
+PAPER_0473,Scaling Distributed Systems for Databases,"Kendra Wang DVM, Ariel Sandoval",2019,SIGMOD,Databases,2
+PAPER_0054,Improving Distributed Systems for Computer Networks,"Evelyn Galvan, Sharon Cochran",2019,NSDI,Computer Networks,0
+PAPER_0267,Improving Distributed Systems for Systems,"Anthony Gonzales, Mr. Lawrence Edwards",2019,FOCS,Systems,3
+PAPER_0503,Analyzing Optimization for Machine Learning,"Kristen Randall, Jennifer Nichols",2019,SIGCOMM,Machine Learning,1
+PAPER_0200,Scaling Neural Networks for Systems,"Robin Young, Craig Morrison",2019,CVPR,Systems,0
+PAPER_0713,Learning Neural Networks for Systems,"Robert Charles, John Smith",2019,SIGMOD,Systems,2
+PAPER_0664,Optimizing Neural Networks for Artificial Intelligence,"Karen Wood, Dawn Parker",2019,SIGMOD,Artificial Intelligence,0
+PAPER_0277,Efficient Optimization for Systems,"Robert Morgan, Nicole Gonzalez",2019,ICML,Systems,0
+PAPER_0293,Efficient Optimization for Computer Networks,"Dwayne Klein, Jeremy Scott",2019,SIGCOMM,Computer Networks,2
+PAPER_0776,Efficient Optimization for Artificial Intelligence,"Alicia Dillon, Crystal James",2019,NeurIPS,Artificial Intelligence,0
+PAPER_0532,Analyzing Optimization for Computer Networks,"Rebekah Greene, Melanie Griffith",2019,FOCS,Computer Networks,1
+PAPER_0675,Efficient Query Processing for Computer Networks,"Destiny Obrien, Timothy Andrews",2019,ICML,Computer Networks,0
+PAPER_0845,Efficient Deep Learning for Computer Networks,"Kim Beltran, Julie Anderson",2019,STOC,Computer Networks,0
+PAPER_0133,Efficient Distributed Systems for Databases,"Kimberly Gibson, Colin Terry",2019,FOCS,Databases,1
+PAPER_0151,Learning Distributed Systems for Theory,"Megan Le, Sara Fuller",2019,FOCS,Theory,0
+PAPER_0528,Optimizing Graph Algorithms for Databases,"Michael Holloway, Brian Hunt",2019,STOC,Databases,0
+PAPER_0303,Analyzing Neural Networks for Computer Networks,"Brian Martin, David Lopez",2019,SIGCOMM,Computer Networks,1
+PAPER_0152,Learning Neural Networks for Systems,"Maria Parker, Kevin Oconnor",2019,NSDI,Systems,1
+PAPER_0879,Improving Optimization for Theory,"Robert Green, Kari Lloyd",2019,VLDB,Theory,1
+PAPER_0854,Optimizing Deep Learning for Artificial Intelligence,"Timothy Andrews, Mr. Joel Peters",2019,NSDI,Artificial Intelligence,1
+PAPER_0872,Analyzing Neural Networks for Theory,"Toni Miller, Rebecca Edwards",2019,ICML,Theory,0
+PAPER_0275,Scaling Query Processing for Databases,"Kelly Lee, Angel Gordon",2019,ICML,Databases,0
+PAPER_0177,Understanding Query Processing for Systems,"Patricia Le, Jesse Perez",2019,ICML,Systems,0
+PAPER_0733,Understanding Neural Networks for Computer Networks,"Corey Norris, Chad Roach",2019,SIGMOD,Computer Networks,0
+PAPER_0386,Optimizing Distributed Systems for Theory,"Eric Patrick, Samuel Wong",2019,SOSP,Theory,3
+PAPER_0409,Improving Deep Learning for Computer Networks,"Michael Poole, Megan Burns",2019,CVPR,Computer Networks,1
+PAPER_0118,Analyzing Distributed Systems for Theory,"Andrew Reynolds, David Davis",2019,STOC,Theory,2
+PAPER_0582,Improving Deep Learning for Machine Learning,"Mitchell Griffith, Levi Lopez",2019,SOSP,Machine Learning,0
+PAPER_0544,Improving Deep Learning for Computer Networks,"Katherine Gallagher, Lucas Schultz",2019,VLDB,Computer Networks,0
+PAPER_0083,Optimizing Neural Networks for Systems,"Alyssa Long, Alyssa Day",2019,STOC,Systems,3
+PAPER_0108,Learning Neural Networks for Databases,"Rodney Morales, Mark Brown",2019,FOCS,Databases,2
+PAPER_0249,Improving Distributed Systems for Computer Networks,"Meghan Rush, Phillip Berry",2019,ICML,Computer Networks,0
+PAPER_0220,Learning Neural Networks for Databases,"Jeremy Mitchell, Joann Ferguson",2019,SIGMOD,Databases,1
+PAPER_0222,Efficient Deep Learning for Artificial Intelligence,"Mrs. Diane Reyes, Tracy Montoya",2019,SOSP,Artificial Intelligence,0
+PAPER_0523,Understanding Graph Algorithms for Theory,"Nicole Barker, James Martin",2019,ICML,Theory,7
+PAPER_0594,Optimizing Distributed Systems for Artificial Intelligence,"Kelly Johnson, Michael Gonzalez",2019,VLDB,Artificial Intelligence,2
+PAPER_0755,Efficient Distributed Systems for Systems,"Henry Taylor, Kevin Hall",2019,STOC,Systems,1
+PAPER_0224,Scaling Distributed Systems for Computer Networks,"Ryan Rosales, Phillip Nelson",2019,NeurIPS,Computer Networks,0
+PAPER_0791,Optimizing Optimization for Machine Learning,"Michael Woods, Lisa Joseph",2019,SOSP,Machine Learning,1
+PAPER_0904,Analyzing Query Processing for Artificial Intelligence,"Joseph Woodward, Joe Miranda",2019,SIGCOMM,Artificial Intelligence,4
+PAPER_0110,Learning Distributed Systems for Theory,"Courtney Mills, Jeremy Dalton",2019,FOCS,Theory,4
+PAPER_0526,Improving Query Processing for Theory,"Lindsay Smith, Robert Torres",2019,FOCS,Theory,0
+PAPER_0735,Efficient Graph Algorithms for Artificial Intelligence,"Denise Guerra, Kristen Jones",2019,CVPR,Artificial Intelligence,0
+PAPER_0173,Efficient Distributed Systems for Theory,"Sharon Boyd, Victor Brown",2019,SOSP,Theory,0
+PAPER_0461,Analyzing Optimization for Computer Networks,"Megan Green, Amanda Sullivan MD",2019,ICML,Computer Networks,1
+PAPER_0387,Efficient Optimization for Theory,"Carly Riggs, Christopher Moore",2019,ICML,Theory,0
+PAPER_0389,Optimizing Deep Learning for Computer Networks,"Allen Mendez, Kevin Price",2019,ICML,Computer Networks,7
+PAPER_0203,Improving Graph Algorithms for Theory,"Lori Hernandez, Jeremy Turner",2019,NSDI,Theory,0
+PAPER_0070,Optimizing Graph Algorithms for Computer Networks,"Cheyenne Horton, David Douglas Jr.",2019,CVPR,Computer Networks,1
+PAPER_0072,Scaling Deep Learning for Artificial Intelligence,"Amber Wright, Joyce Solis",2019,NSDI,Artificial Intelligence,3
+PAPER_0895,Optimizing Deep Learning for Machine Learning,"Christopher Jones, Janet Cook",2019,SOSP,Machine Learning,0
+PAPER_0513,Learning Neural Networks for Databases,"Lee Steele, Steve Rivera",2019,VLDB,Databases,0
+PAPER_0393,Analyzing Query Processing for Machine Learning,"Lisa Cervantes, Elizabeth Mendez",2019,VLDB,Machine Learning,0
+PAPER_0075,Analyzing Query Processing for Theory,"David Wright, Pamela Boyd",2019,SIGMOD,Theory,0
+PAPER_0114,Scaling Neural Networks for Databases,"Michael Bradshaw, Lori Guerrero",2019,VLDB,Databases,0
+PAPER_0970,Learning Deep Learning for Systems,"Jorge Lee, Larry Harding",2019,SOSP,Systems,0
+PAPER_0714,Analyzing Deep Learning for Systems,"Theresa Woods, Jeffrey Carter",2020,FOCS,Systems,5
+PAPER_0906,Improving Optimization for Databases,"Lydia Howard, Mark Moss",2020,STOC,Databases,2
+PAPER_0799,Improving Distributed Systems for Systems,"Eddie Sanders, Ronald Murray",2020,FOCS,Systems,0
+PAPER_0908,Efficient Deep Learning for Theory,"Elizabeth Ferguson, Joann Forbes",2020,NSDI,Theory,0
+PAPER_0798,Understanding Query Processing for Machine Learning,"Jennifer Moss, Kelli Mccoy",2020,SIGMOD,Machine Learning,0
+PAPER_0751,Understanding Optimization for Computer Networks,"Cindy Cannon, Dawn Nixon",2020,SOSP,Computer Networks,0
+PAPER_0996,Scaling Query Processing for Systems,"Bryan King, Michael Webster",2020,SIGMOD,Systems,4
+PAPER_0994,Understanding Neural Networks for Artificial Intelligence,"Carlos Miller, Rachel Jones",2020,SIGCOMM,Artificial Intelligence,0
+PAPER_0833,Learning Deep Learning for Systems,"Paula Gentry, Alexander Webb",2020,STOC,Systems,1
+PAPER_0856,Improving Query Processing for Machine Learning,"Jamie Snyder, Ann Montoya",2020,VLDB,Machine Learning,0
+PAPER_0823,Scaling Optimization for Systems,"Curtis Campbell, Elizabeth Hunter",2020,CVPR,Systems,0
+PAPER_0812,Efficient Distributed Systems for Machine Learning,"Amanda Nash, Sara Evans",2020,NeurIPS,Machine Learning,0
+PAPER_0773,Understanding Distributed Systems for Computer Networks,"Brenda Hale, Kevin Alvarado",2020,NeurIPS,Computer Networks,0
+PAPER_0800,Efficient Deep Learning for Computer Networks,"Louis Brown, Brenda Gallegos",2020,NeurIPS,Computer Networks,1
+PAPER_0985,Optimizing Neural Networks for Computer Networks,"Joseph Mayer, Pamela White",2020,ICML,Computer Networks,2
+PAPER_0984,Scaling Deep Learning for Machine Learning,"Christopher Nelson, Thomas Kelly",2020,VLDB,Machine Learning,1
+PAPER_0883,Efficient Neural Networks for Theory,"Eric Reese, Kim James",2020,NSDI,Theory,3
+PAPER_0830,Understanding Distributed Systems for Artificial Intelligence,"Sarah Duncan, Kurt Hancock",2020,STOC,Artificial Intelligence,0
+PAPER_0774,Understanding Graph Algorithms for Artificial Intelligence,"Christopher Campbell, Lisa Brown",2020,VLDB,Artificial Intelligence,1
+PAPER_0738,Optimizing Distributed Systems for Databases,"Mary Ryan, Joseph Jimenez",2020,FOCS,Databases,1
+PAPER_0993,Optimizing Query Processing for Theory,"Robert Walker, Brenda Perez",2020,VLDB,Theory,1
+PAPER_0927,Optimizing Distributed Systems for Machine Learning,"Patrick Buckley, Richard Washington",2020,CVPR,Machine Learning,0
+PAPER_0000,Learning Optimization for Artificial Intelligence,"Allison Hill, Noah Rhodes",2020,VLDB,Artificial Intelligence,0
+PAPER_0708,Improving Query Processing for Databases,"Mark Anderson, Alyssa Alvarado",2020,CVPR,Databases,1
+PAPER_0308,Optimizing Neural Networks for Systems,"Bryan Parker, Jonathan Jacobson",2020,ICML,Systems,2
+PAPER_0333,Learning Neural Networks for Computer Networks,"David Harris, Tammy Boone",2020,NeurIPS,Computer Networks,1
+PAPER_0355,Understanding Graph Algorithms for Computer Networks,"Anthony Jones, Stephanie Elliott",2020,SOSP,Computer Networks,0
+PAPER_0380,Optimizing Query Processing for Systems,"Mary Kelly, Amanda Terrell",2020,SIGCOMM,Systems,0
+PAPER_0382,Efficient Query Processing for Databases,"Jorge Stone, Laura Griffin",2020,FOCS,Databases,2
+PAPER_0399,Analyzing Query Processing for Machine Learning,"Bradley Johnson DDS, Donald Medina",2020,NSDI,Machine Learning,0
+PAPER_0402,Efficient Optimization for Systems,"Kimberly Fritz, Ronald Potter",2020,STOC,Systems,0
+PAPER_0297,Learning Deep Learning for Computer Networks,"Tanya Russell, Sherry Woods",2020,ICML,Computer Networks,1
+PAPER_0412,Improving Distributed Systems for Systems,"Aaron Schroeder, Monica Ellis",2020,FOCS,Systems,0
+PAPER_0435,Optimizing Deep Learning for Theory,"Kimberly Myers, Sandra Becker",2020,CVPR,Theory,0
+PAPER_0446,Efficient Deep Learning for Machine Learning,"Jake Shaw, Cassie Brock",2020,NeurIPS,Machine Learning,1
+PAPER_0458,Analyzing Distributed Systems for Databases,"Jason Herrera, Christine Parker",2020,FOCS,Databases,2
+PAPER_0476,Scaling Neural Networks for Databases,"Renee Wolfe, Alyssa Haynes",2020,STOC,Databases,1
+PAPER_0492,Optimizing Graph Algorithms for Databases,"Carla Jones, Elizabeth Flores",2020,NeurIPS,Databases,1
+PAPER_0497,Efficient Graph Algorithms for Machine Learning,"Anthony Armstrong, Brittany Ward",2020,NSDI,Machine Learning,0
+PAPER_0556,Learning Neural Networks for Machine Learning,"Nathan Wilson, Brian Gonzalez",2020,NSDI,Machine Learning,2
+PAPER_0433,Understanding Neural Networks for Theory,"Lori Mason, Michael Miller",2020,NeurIPS,Theory,0
+PAPER_0586,Efficient Neural Networks for Theory,"Mr. Thomas Thompson, Monica Anderson",2020,STOC,Theory,1
+PAPER_0296,Scaling Distributed Systems for Artificial Intelligence,"Jason Love, Randy Smith",2020,VLDB,Artificial Intelligence,0
+PAPER_0280,Optimizing Query Processing for Machine Learning,"Nancy Evans MD, Kim Erickson",2020,CVPR,Machine Learning,0
+PAPER_0002,Optimizing Neural Networks for Systems,"Cristian Santos, Connie Lawrence",2020,FOCS,Systems,0
+PAPER_0019,Optimizing Optimization for Machine Learning,"Elizabeth Fowler, Brittany Farmer",2020,SIGMOD,Machine Learning,1
+PAPER_0033,Efficient Query Processing for Theory,"Tracy House, Carol Tucker",2020,SIGCOMM,Theory,5
+PAPER_0057,Scaling Neural Networks for Systems,"Garrett Lin, Diana May",2020,ICML,Systems,0
+PAPER_0067,Understanding Deep Learning for Systems,"Rebecca Jackson, Jose Schultz",2020,SIGMOD,Systems,1
+PAPER_0076,Analyzing Deep Learning for Systems,"Denise Jones, Devon Flores",2020,VLDB,Systems,3
+PAPER_0089,Efficient Query Processing for Computer Networks,"Lawrence Adkins, Robert Oconnell",2020,ICML,Computer Networks,0
+PAPER_0281,Scaling Optimization for Artificial Intelligence,"Robert Richardson, Veronica Silva",2020,ICML,Artificial Intelligence,0
+PAPER_0123,Analyzing Graph Algorithms for Artificial Intelligence,"Krista Gibson, Frank Cordova",2020,FOCS,Artificial Intelligence,1
+PAPER_0183,Understanding Distributed Systems for Systems,"Courtney Rodriguez, Holly Farmer",2020,ICML,Systems,0
+PAPER_0196,Learning Neural Networks for Computer Networks,"Brian Smith, Robert Montgomery",2020,FOCS,Computer Networks,0
+PAPER_0213,Understanding Neural Networks for Machine Learning,"Jenna Larson, Emily Bennett",2020,STOC,Machine Learning,2
+PAPER_0221,Optimizing Neural Networks for Theory,"Robert Harrison, Holly Valentine",2020,VLDB,Theory,1
+PAPER_0226,Efficient Deep Learning for Artificial Intelligence,"Alexander Brown, Cynthia Vang",2020,SIGCOMM,Artificial Intelligence,4
+PAPER_0257,Efficient Query Processing for Artificial Intelligence,"Angelica Parker, Dr. Kelly Hammond DVM",2020,STOC,Artificial Intelligence,0
+PAPER_0272,Scaling Query Processing for Computer Networks,"Mr. Alexander Landry MD, Cindy Gomez",2020,SOSP,Computer Networks,0
+PAPER_0169,Learning Graph Algorithms for Databases,"Scott Thomas, David Thompson",2020,SIGCOMM,Databases,2
+PAPER_0602,Learning Deep Learning for Databases,"Michael Lopez, Jose Bennett",2020,STOC,Databases,1
+PAPER_0344,Optimizing Neural Networks for Systems,"Katherine Stark, Maria Brown",2020,FOCS,Systems,0
+PAPER_0999,Scaling Neural Networks for Machine Learning,"Monica Allen, Annette Lane",2020,SOSP,Machine Learning,0
+PAPER_0651,Optimizing Distributed Systems for Systems,"Jerry Haney, Carolyn Greer",2020,SOSP,Systems,1
+PAPER_0635,Analyzing Query Processing for Databases,"Kevin Escobar, Kimberly Lutz",2020,SIGCOMM,Databases,0
+PAPER_0690,Improving Deep Learning for Computer Networks,"Kevin Nguyen, Debbie Dunn",2020,VLDB,Computer Networks,1
+PAPER_0676,Efficient Distributed Systems for Databases,"Jason Rodriguez, Edward Arroyo",2020,SOSP,Databases,0
+PAPER_0660,Efficient Neural Networks for Systems,"Diane Mcdowell, Colin Fletcher",2020,NeurIPS,Systems,2
+PAPER_0633,Understanding Deep Learning for Machine Learning,"Shannon Taylor, Deborah Mercado",2021,STOC,Machine Learning,1
+PAPER_0807,Analyzing Optimization for Computer Networks,"Michael Barnes, Randy Griffin",2021,ICML,Computer Networks,0
+PAPER_0459,Improving Optimization for Computer Networks,"Bryan Moore, Samantha Terry",2021,SOSP,Computer Networks,0
+PAPER_0632,Improving Optimization for Computer Networks,"Ian Torres, Casey Obrien",2021,FOCS,Computer Networks,1
+PAPER_0802,Analyzing Distributed Systems for Computer Networks,"Jason Hayes, Kevin Marquez",2021,SIGCOMM,Computer Networks,0
+PAPER_0701,Scaling Distributed Systems for Systems,"Robert Rogers, Laura Sweeney",2021,FOCS,Systems,0
+PAPER_0046,Understanding Optimization for Databases,"Denise Jacobs, Christina Walters",2021,SIGCOMM,Databases,0
+PAPER_0375,Efficient Deep Learning for Systems,"Krista Benton, Michael Gonzales",2021,SIGMOD,Systems,0
+PAPER_0284,Improving Deep Learning for Computer Networks,"Lisa Randall, Michael Johnson",2021,CVPR,Computer Networks,0
+PAPER_0504,Understanding Deep Learning for Databases,"Karen Keith, Blake Orr",2021,SIGCOMM,Databases,2
+PAPER_0977,Analyzing Query Processing for Machine Learning,"Breanna Lopez, Julian Williams",2021,SOSP,Machine Learning,1
+PAPER_0447,Learning Query Processing for Computer Networks,"Dr. Andrea Marshall, Ryan Murphy",2021,SIGMOD,Computer Networks,0
+PAPER_0318,Understanding Distributed Systems for Artificial Intelligence,"Timothy Johnson, Randy Cannon",2021,SIGCOMM,Artificial Intelligence,0
+PAPER_0166,Improving Neural Networks for Systems,"Jordan Bates, Linda Smith",2021,VLDB,Systems,1
+PAPER_0326,Understanding Graph Algorithms for Databases,"David Robinson, Amy Gordon",2021,STOC,Databases,0
+PAPER_0844,Improving Distributed Systems for Theory,"Melissa Jensen, Robert Marquez",2021,SIGCOMM,Theory,0
+PAPER_0141,Scaling Deep Learning for Machine Learning,"Jessica Garcia, Shelia Wallace",2021,NeurIPS,Machine Learning,0
+PAPER_0392,Understanding Graph Algorithms for Computer Networks,"Margaret Harper, Laurie Bailey",2021,STOC,Computer Networks,0
+PAPER_0718,Optimizing Graph Algorithms for Theory,"Rhonda Gutierrez, Catherine Roberts",2021,FOCS,Theory,1
+PAPER_0640,Analyzing Deep Learning for Computer Networks,"Daniel Freeman, Jacob Williams",2021,SIGMOD,Computer Networks,0
+PAPER_0362,Improving Deep Learning for Computer Networks,"Mary Miller, Rebecca Marquez",2021,NSDI,Computer Networks,1
+PAPER_0283,Learning Query Processing for Machine Learning,"Paula Lane, Lauren Jackson",2021,SIGCOMM,Machine Learning,1
+PAPER_0411,Learning Distributed Systems for Computer Networks,"Jose Ramirez, Jackie Clements",2021,SIGCOMM,Computer Networks,0
+PAPER_0853,Understanding Optimization for Databases,"Jessica Cobb, Cynthia Bates",2021,NeurIPS,Databases,0
+PAPER_0709,Efficient Distributed Systems for Computer Networks,"Erika Alvarez, Kimberly Nelson",2021,NeurIPS,Computer Networks,2
+PAPER_0150,Efficient Distributed Systems for Machine Learning,"Tanner Mitchell DDS, Heather Fields",2021,CVPR,Machine Learning,0
+PAPER_0098,Improving Deep Learning for Machine Learning,"Daniel Salinas, Spencer Haynes",2021,CVPR,Machine Learning,1
+PAPER_0659,Analyzing Optimization for Machine Learning,"Melissa Davis, John Hall",2021,NeurIPS,Machine Learning,2
+PAPER_0329,Understanding Distributed Systems for Machine Learning,"Travis Hobbs, Lori Simmons",2021,SIGMOD,Machine Learning,1
+PAPER_0147,Optimizing Graph Algorithms for Systems,"Ryan Gonzalez, John Young",2021,SIGMOD,Systems,2
+PAPER_0673,Learning Neural Networks for Databases,"Penny Gomez MD, Kelly Mclaughlin",2021,NSDI,Databases,0
+PAPER_0694,Understanding Graph Algorithms for Systems,"Charles Haley, Robert Thompson",2021,FOCS,Systems,0
+PAPER_0206,Efficient Deep Learning for Artificial Intelligence,"Julian Conner, Joanna Pacheco",2021,SIGMOD,Artificial Intelligence,1
+PAPER_0919,Improving Distributed Systems for Computer Networks,"Christopher Davis, Stacie Butler",2021,SOSP,Computer Networks,1
+PAPER_0581,Scaling Query Processing for Artificial Intelligence,"Dorothy Boyd, Amber Martin",2021,SIGCOMM,Artificial Intelligence,0
+PAPER_0900,Efficient Query Processing for Machine Learning,"Deborah Graves, Laura Robertson",2021,ICML,Machine Learning,0
+PAPER_0211,Learning Optimization for Computer Networks,"Michael Mitchell, Mary Escobar",2021,SIGMOD,Computer Networks,0
+PAPER_0767,Analyzing Graph Algorithms for Databases,"Michael Henderson, Frank Wheeler",2021,VLDB,Databases,0
+PAPER_0918,Learning Distributed Systems for Artificial Intelligence,"Ryan Salazar, Alexis Tucker",2021,SOSP,Artificial Intelligence,0
+PAPER_0770,Improving Deep Learning for Machine Learning,"Ashley Brown, Tammy Melton",2021,SIGCOMM,Machine Learning,0
+PAPER_0681,Analyzing Query Processing for Computer Networks,"Danielle Davis, Samantha Jones",2021,NeurIPS,Computer Networks,0
+PAPER_0011,Optimizing Neural Networks for Computer Networks,"Ethan Adams, Tommy Walter",2021,NSDI,Computer Networks,0
+PAPER_0261,Understanding Neural Networks for Artificial Intelligence,"Hannah Everett, Sarah King",2021,NeurIPS,Artificial Intelligence,0
+PAPER_0570,Learning Optimization for Machine Learning,"Patricia Ray, Vanessa Santiago",2021,SIGCOMM,Machine Learning,0
+PAPER_0194,Improving Query Processing for Theory,"Sandra Drake, Scott Williams",2021,ICML,Theory,1
+PAPER_0777,Scaling Optimization for Computer Networks,"Ariana Stewart, Kim Lopez",2021,SIGCOMM,Computer Networks,0
+PAPER_0775,Understanding Distributed Systems for Databases,"Alejandra Price, Samuel Keller",2021,SIGCOMM,Databases,1
+PAPER_0018,Scaling Neural Networks for Systems,"Sherri Baker, Cassandra Gaines",2021,FOCS,Systems,1
+PAPER_0236,Analyzing Graph Algorithms for Machine Learning,"Lori Ingram, Evelyn Williams",2021,ICML,Machine Learning,0
+PAPER_0216,Analyzing Distributed Systems for Theory,"Travis Tucker, Chad Jones",2021,NeurIPS,Theory,1
+PAPER_0540,Optimizing Deep Learning for Machine Learning,"Kathryn Dillon, Edwin Brown",2021,STOC,Machine Learning,0
+PAPER_0595,Understanding Query Processing for Artificial Intelligence,"Candace Mitchell, Ryan Vaughn",2021,ICML,Artificial Intelligence,1
+PAPER_0191,Efficient Graph Algorithms for Theory,"Douglas Gregory, Mr. Andrew Foster",2021,FOCS,Theory,0
+PAPER_0596,Optimizing Neural Networks for Machine Learning,"Paul Johnson, Ashley Parrish",2021,ICML,Machine Learning,0
+PAPER_0546,Scaling Optimization for Machine Learning,"Frank Whitaker, Michael Sims",2021,SOSP,Machine Learning,1
+PAPER_0746,Improving Graph Algorithms for Systems,"Chelsey Fox, Mario White",2021,CVPR,Systems,0
+PAPER_0917,Analyzing Query Processing for Artificial Intelligence,"Michael Tran, Timothy Williams",2021,NeurIPS,Artificial Intelligence,0
+PAPER_0180,Optimizing Neural Networks for Databases,"Parker Cain, Laurie Hoffman",2021,STOC,Databases,0
+PAPER_0907,Efficient Query Processing for Theory,"Corey Cortez, Katherine Brown",2021,SIGMOD,Theory,0
+PAPER_0902,Efficient Graph Algorithms for Artificial Intelligence,"April Finley, Karen Bradley",2022,SIGCOMM,Artificial Intelligence,0
+PAPER_0655,Learning Neural Networks for Machine Learning,"John Mendez, Richard Gordon",2022,STOC,Machine Learning,0
+PAPER_0243,Analyzing Graph Algorithms for Computer Networks,"Monica Miller, Samantha Gardner",2022,VLDB,Computer Networks,0
+PAPER_0146,Efficient Distributed Systems for Computer Networks,"Jeremy Reed, Margaret Coleman",2022,STOC,Computer Networks,0
+PAPER_0846,Improving Neural Networks for Machine Learning,"Tamara Mcdonald, Michael Mckinney",2022,NSDI,Machine Learning,0
+PAPER_0158,Learning Neural Networks for Systems,"Lauren Carson, Ashley Hall",2022,SIGMOD,Systems,0
+PAPER_0233,Improving Query Processing for Artificial Intelligence,"Jason Beck, William Jones",2022,STOC,Artificial Intelligence,0
+PAPER_0943,Improving Graph Algorithms for Theory,"Mark Dalton, Steven Cook",2022,ICML,Theory,3
+PAPER_0884,Analyzing Distributed Systems for Systems,"Karen Thomas, Alexandra Ho",2022,STOC,Systems,0
+PAPER_0335,Optimizing Neural Networks for Machine Learning,"Chelsea Gill, Kristin Mendoza",2022,FOCS,Machine Learning,0
+PAPER_0279,Optimizing Query Processing for Machine Learning,"Larry Robertson, Louis Martin",2022,SIGMOD,Machine Learning,1
+PAPER_0720,Optimizing Optimization for Systems,"Joseph Lopez, Derrick Espinoza",2022,STOC,Systems,0
+PAPER_0285,Analyzing Graph Algorithms for Theory,"Ashley Smith, Christian Vaughn",2022,STOC,Theory,0
+PAPER_0288,Understanding Neural Networks for Artificial Intelligence,"Thomas Peterson, Raymond Le",2022,CVPR,Artificial Intelligence,0
+PAPER_0891,Optimizing Distributed Systems for Machine Learning,"Mary Houston, Margaret Erickson",2022,SIGCOMM,Machine Learning,0
+PAPER_0289,Efficient Optimization for Machine Learning,"Melissa Bishop, David Grant",2022,NSDI,Machine Learning,0
+PAPER_0609,Understanding Graph Algorithms for Systems,"Jill Conway, Lisa Haley",2022,ICML,Systems,0
+PAPER_0672,Scaling Neural Networks for Systems,"Christopher Johnson, Aaron Moore",2022,STOC,Systems,0
+PAPER_0168,Analyzing Graph Algorithms for Artificial Intelligence,"Daniel Kane, Charles Lester",2022,NSDI,Artificial Intelligence,0
+PAPER_0309,Improving Deep Learning for Databases,"Emily Wilson, Elizabeth Mendez",2022,FOCS,Databases,0
+PAPER_0312,Efficient Graph Algorithms for Machine Learning,"Shelley Miller, Michael Miller",2022,ICML,Machine Learning,0
+PAPER_0314,Learning Optimization for Machine Learning,"Joseph Wilson, Kevin Davis",2022,ICML,Machine Learning,0
+PAPER_0256,Analyzing Graph Algorithms for Databases,"Allison Spencer, Robert Arnold",2022,NSDI,Databases,0
+PAPER_0885,Analyzing Graph Algorithms for Computer Networks,"Michael Nixon, Amanda Hardin",2022,STOC,Computer Networks,0
+PAPER_0862,Understanding Query Processing for Machine Learning,"Sharon Young, Jennifer Flores",2022,SOSP,Machine Learning,0
+PAPER_0163,Analyzing Neural Networks for Machine Learning,"Brett Burns, Trevor Johnson",2022,FOCS,Machine Learning,0
+PAPER_0379,Understanding Optimization for Theory,"Heather Woodard, Margaret Miller",2022,FOCS,Theory,1
+PAPER_0956,Optimizing Graph Algorithms for Systems,"Crystal Meza, Jennifer Cooper",2022,STOC,Systems,0
+PAPER_0840,Learning Distributed Systems for Theory,"Adrian Dean, Christine Bell",2022,NeurIPS,Theory,0
+PAPER_0481,Improving Graph Algorithms for Theory,"Shannon Yu, Tom Foster",2022,NeurIPS,Theory,0
+PAPER_0487,Understanding Graph Algorithms for Machine Learning,"Taylor Taylor, Cynthia Haas",2022,ICML,Machine Learning,0
+PAPER_0622,Understanding Deep Learning for Theory,"Michael Sloan, Monica Brooks",2022,SIGMOD,Theory,0
+PAPER_0137,Understanding Optimization for Theory,"Joyce Bowen, Matthew Moore",2022,SIGMOD,Theory,0
+PAPER_0500,Understanding Query Processing for Systems,"Matthew Davis MD, Stephen Wood",2022,SOSP,Systems,3
+PAPER_0043,Improving Optimization for Machine Learning,"Shirley Suarez, Christopher Bass",2022,SOSP,Machine Learning,0
+PAPER_0039,Learning Graph Algorithms for Theory,"Steve Sanchez, Lisa Barnes",2022,SIGCOMM,Theory,1
+PAPER_0525,Optimizing Distributed Systems for Computer Networks,"Alejandro Deleon, Alexa Buck",2022,CVPR,Computer Networks,0
+PAPER_0535,Improving Optimization for Computer Networks,"Susan Powers, Sarah Pittman",2022,SIGMOD,Computer Networks,0
+PAPER_0539,Understanding Optimization for Theory,"Julie Delacruz, Terry Jones",2022,ICML,Theory,0
+PAPER_0036,Optimizing Neural Networks for Machine Learning,"Brittney Phillips, Lauren Daniels",2022,VLDB,Machine Learning,1
+PAPER_0973,Learning Query Processing for Machine Learning,"Willie Lara, Robert Waller",2022,STOC,Machine Learning,1
+PAPER_0782,Scaling Neural Networks for Databases,"Mary Miller, Tyler Salazar",2022,ICML,Databases,0
+PAPER_0030,Understanding Graph Algorithms for Systems,"Victoria Garcia, Gerald Hensley",2022,NeurIPS,Systems,0
+PAPER_0571,Optimizing Optimization for Databases,"Joseph Haynes, Matthew Wright",2022,SIGMOD,Databases,1
+PAPER_0987,Improving Query Processing for Artificial Intelligence,"Michael Barker, Kevin Morrow",2022,FOCS,Artificial Intelligence,4
+PAPER_0769,Learning Query Processing for Computer Networks,"Andrew Meyers, James Todd",2022,CVPR,Computer Networks,0
+PAPER_0988,Scaling Optimization for Databases,"Joseph Watson, Mr. Thomas Garcia",2022,VLDB,Databases,0
+PAPER_0765,Optimizing Query Processing for Artificial Intelligence,"Justin Freeman, Christina Gilbert",2022,STOC,Artificial Intelligence,0
+PAPER_0585,Efficient Deep Learning for Systems,"Tina Taylor, Mr. Anthony Mcconnell PhD",2022,SIGMOD,Systems,0
+PAPER_0620,Analyzing Optimization for Theory,"Preston Kim, Matthew Wells",2022,NSDI,Theory,0
+PAPER_0757,Efficient Query Processing for Theory,"Carrie Petersen, Laura Velez",2022,STOC,Theory,1
+PAPER_0753,Analyzing Neural Networks for Machine Learning,"Eric Walker, Alison Short",2022,VLDB,Machine Learning,0
+PAPER_0007,Efficient Deep Learning for Artificial Intelligence,"Dylan Miller, Brian Ramirez",2022,NSDI,Artificial Intelligence,0
+PAPER_0702,Analyzing Distributed Systems for Machine Learning,"Christopher Perez, Eddie Adams",2022,VLDB,Machine Learning,0
+PAPER_0803,Improving Query Processing for Machine Learning,"Jesse Wright, Susan Hogan",2022,NeurIPS,Machine Learning,0
+PAPER_0998,Understanding Optimization for Theory,"Ryan Mcmahon, Hannah Martin",2022,SIGCOMM,Theory,0
+PAPER_0687,Efficient Distributed Systems for Databases,"William Moon IV, Kenneth Brown",2022,ICML,Databases,0
+PAPER_0826,Analyzing Deep Learning for Systems,"Maria Olson, Stephanie Herrera",2022,SIGCOMM,Systems,0
+PAPER_0637,Improving Query Processing for Databases,"John Dixon, Jonathan Bates",2022,SIGCOMM,Databases,0
+PAPER_0683,Learning Deep Learning for Databases,"Susan Porter, Nicolas Salas",2022,NeurIPS,Databases,0
+PAPER_0957,Learning Distributed Systems for Computer Networks,"Erin Watkins, Sarah Wallace",2022,CVPR,Computer Networks,0
+PAPER_0100,Efficient Optimization for Computer Networks,"Melissa Brewer, Ricky Davis II",2022,SIGMOD,Computer Networks,0
+PAPER_0428,Understanding Distributed Systems for Systems,"Elizabeth Holmes, Nicole Phillips",2022,FOCS,Systems,0
+PAPER_0697,Understanding Query Processing for Databases,"Joanna Cook, Justin Frederick",2022,NSDI,Databases,0
+PAPER_0416,Efficient Distributed Systems for Databases,"Scott Alexander, Tyler Harris",2022,STOC,Databases,0
+PAPER_0716,Efficient Distributed Systems for Databases,"Omar Price, Dennis Henderson",2022,NeurIPS,Databases,1
+PAPER_0828,Analyzing Distributed Systems for Artificial Intelligence,"Emily Herrera, Michael Marsh",2022,VLDB,Artificial Intelligence,0
+PAPER_0442,Analyzing Deep Learning for Artificial Intelligence,"Holly Scott, Kenneth Sharp",2022,NeurIPS,Artificial Intelligence,3
+PAPER_0648,Understanding Deep Learning for Artificial Intelligence,"Alison Williams, Candace Soto",2022,SIGMOD,Artificial Intelligence,0
+PAPER_0443,Scaling Query Processing for Theory,"Jordan Williams, Dana Ruiz",2022,CVPR,Theory,0
+PAPER_0969,Analyzing Optimization for Databases,"Diana Johnson, Jill Powers",2022,NSDI,Databases,0
+PAPER_0808,Understanding Distributed Systems for Machine Learning,"Autumn Anderson, Marcus King",2022,NeurIPS,Machine Learning,1
+PAPER_0478,Optimizing Deep Learning for Databases,"Eric Henry Jr., Daniel Fox",2022,NeurIPS,Databases,0
+PAPER_0119,Analyzing Query Processing for Artificial Intelligence,"Sara Johnston, Yvonne Chambers",2023,SIGMOD,Artificial Intelligence,1
+PAPER_0134,Optimizing Distributed Systems for Systems,"Cynthia Rowe, Patrick Thornton",2023,STOC,Systems,1
+PAPER_0955,Optimizing Distributed Systems for Databases,"Gregory Wallace, Dorothy Brown",2023,ICML,Databases,1
+PAPER_0991,Understanding Graph Algorithms for Theory,"Robert Mclean, Eric Cox",2023,NeurIPS,Theory,0
+PAPER_0915,Scaling Optimization for Systems,"Erika Daugherty, Brenda Copeland",2023,SIGCOMM,Systems,0
+PAPER_0707,Scaling Distributed Systems for Computer Networks,"Christopher Pena, Ellen Wright",2023,CVPR,Computer Networks,0
+PAPER_0703,Analyzing Neural Networks for Computer Networks,"Denise Wallace, Heidi Matthews",2023,FOCS,Computer Networks,1
+PAPER_0944,Efficient Graph Algorithms for Computer Networks,"Jeffery Nelson, Kimberly Norton",2023,NSDI,Computer Networks,0
+PAPER_0010,Optimizing Query Processing for Databases,"Margaret Hawkins DDS, Patty Perez",2023,ICML,Databases,0
+PAPER_0015,Efficient Neural Networks for Machine Learning,"Rebecca Henderson, James Ferrell",2023,NSDI,Machine Learning,0
+PAPER_0167,Optimizing Neural Networks for Systems,"Dana Martinez, Andrea Hubbard",2023,FOCS,Systems,0
+PAPER_0022,Efficient Query Processing for Artificial Intelligence,"Angelica Tucker, Philip Cannon",2023,NSDI,Artificial Intelligence,0
+PAPER_0029,Improving Optimization for Artificial Intelligence,"Brent Jordan, John Daniel",2023,CVPR,Artificial Intelligence,0
+PAPER_0936,Analyzing Distributed Systems for Artificial Intelligence,"Nicholas Fitzgerald, Garrett Riley",2023,SOSP,Artificial Intelligence,0
+PAPER_0156,Understanding Neural Networks for Artificial Intelligence,"Shannon Ramsey, Tracy Ballard",2023,STOC,Artificial Intelligence,0
+PAPER_0960,Analyzing Distributed Systems for Theory,"Michelle Mitchell, Sara Schwartz",2023,VLDB,Theory,0
+PAPER_0037,Optimizing Graph Algorithms for Systems,"Amy Silva, Sarah Moore",2023,SIGMOD,Systems,0
+PAPER_0175,Efficient Neural Networks for Machine Learning,"Ana Hill, Kimberly Nguyen",2023,VLDB,Machine Learning,0
+PAPER_0698,Optimizing Deep Learning for Systems,"Alejandro Martinez, Tracey Gonzalez",2023,VLDB,Systems,0
+PAPER_0968,Improving Query Processing for Machine Learning,"Brandon Brown, Lauren Walker",2023,SOSP,Machine Learning,0
+PAPER_0932,Improving Neural Networks for Computer Networks,"Vanessa Harris, Michael Brown",2023,SIGCOMM,Computer Networks,0
+PAPER_0061,Understanding Graph Algorithms for Artificial Intelligence,"April Frost, Michelle Harmon",2023,NeurIPS,Artificial Intelligence,0
+PAPER_0972,Efficient Neural Networks for Databases,"Gregory Madden, Anita Luna",2023,STOC,Databases,0
+PAPER_0199,Understanding Distributed Systems for Artificial Intelligence,"Ashley Hicks, Hannah Luna",2023,NeurIPS,Artificial Intelligence,1
+PAPER_0983,Efficient Deep Learning for Theory,"Sarah Martin, Francisco Johns",2023,SIGMOD,Theory,1
+PAPER_0290,Analyzing Neural Networks for Theory,"William Evans, Daniel Bush",2023,NSDI,Theory,0
+PAPER_0410,Efficient Graph Algorithms for Systems,"Debra Perry, Mark Beard",2023,CVPR,Systems,0
+PAPER_0440,Learning Optimization for Computer Networks,"Patricia Johnson, Denise Brown",2023,NSDI,Computer Networks,0
+PAPER_0778,Efficient Graph Algorithms for Artificial Intelligence,"Judith House, David Moreno",2023,NSDI,Artificial Intelligence,0
+PAPER_0563,Efficient Distributed Systems for Computer Networks,"Mary Jackson, Jeffrey Howell",2023,CVPR,Computer Networks,0
+PAPER_0348,Optimizing Optimization for Machine Learning,"Joseph Hill, Alicia Li",2023,NSDI,Machine Learning,0
+PAPER_0849,Scaling Query Processing for Systems,"John Bell, Christopher Tate",2023,NeurIPS,Systems,0
+PAPER_0530,Analyzing Query Processing for Artificial Intelligence,"Arthur Mcneil, Shannon Green",2023,NeurIPS,Artificial Intelligence,0
+PAPER_0364,Efficient Query Processing for Systems,"Aaron Parker, Derrick Anderson",2023,NeurIPS,Systems,0
+PAPER_0509,Optimizing Optimization for Databases,"Jimmy Marks, Lisa Mills",2023,SIGCOMM,Databases,0
+PAPER_0385,Learning Optimization for Databases,"Jesse Clark, Mr. Jeffrey Horton",2023,NeurIPS,Databases,0
+PAPER_0508,Understanding Deep Learning for Theory,"Suzanne Jones, James Nguyen",2023,CVPR,Theory,0
+PAPER_0398,Analyzing Neural Networks for Machine Learning,"Tracey Wagner, Michael Perry PhD",2023,FOCS,Machine Learning,0
+PAPER_0793,Scaling Deep Learning for Computer Networks,"Alexis Nelson, Patrick Mcneil",2023,SOSP,Computer Networks,0
+PAPER_0407,Optimizing Graph Algorithms for Artificial Intelligence,"Scott Duke, Anna Estes",2023,STOC,Artificial Intelligence,0
+PAPER_0228,Learning Distributed Systems for Theory,"Dustin Gallegos, Brenda Thornton",2023,NeurIPS,Theory,0
+PAPER_0419,Optimizing Neural Networks for Databases,"Michael Young, Michele Smith",2023,STOC,Databases,0
+PAPER_0420,Analyzing Neural Networks for Artificial Intelligence,"Casey Perez, Alexandra Dominguez",2023,CVPR,Artificial Intelligence,0
+PAPER_0488,Optimizing Deep Learning for Artificial Intelligence,"Stephen Davis, Margaret Tanner",2023,VLDB,Artificial Intelligence,0
+PAPER_0426,Scaling Query Processing for Systems,"Victor Edwards, Donald Miller",2023,CVPR,Systems,0
+PAPER_0430,Optimizing Optimization for Machine Learning,"Vanessa Hatfield, Bonnie Valencia",2023,FOCS,Machine Learning,0
+PAPER_0434,Optimizing Graph Algorithms for Computer Networks,"Lisa Ramirez, Jorge Harris",2023,ICML,Computer Networks,0
+PAPER_0740,Optimizing Deep Learning for Computer Networks,"Russell Anderson, Christina Washington",2023,VLDB,Computer Networks,0
+PAPER_0341,Analyzing Graph Algorithms for Artificial Intelligence,"Dean Donovan, Jennifer Hernandez",2023,SIGCOMM,Artificial Intelligence,0
+PAPER_0857,Efficient Distributed Systems for Databases,"Stephanie Fields, Charles Hernandez",2023,SIGCOMM,Databases,1
+PAPER_0343,Efficient Graph Algorithms for Theory,"Maria Henry, Robert Jackson",2023,FOCS,Theory,1
+PAPER_0864,Scaling Graph Algorithms for Systems,"Tim Larsen, Zachary Santiago",2023,ICML,Systems,0
+PAPER_0230,Efficient Neural Networks for Theory,"Kelsey Rodriguez, Eric Williams",2023,STOC,Theory,0
+PAPER_0604,Efficient Neural Networks for Artificial Intelligence,"Brittney Hernandez, Anthony Randolph",2023,VLDB,Artificial Intelligence,0
+PAPER_0748,Optimizing Neural Networks for Computer Networks,"Sonya Jackson, James Morgan",2023,SIGCOMM,Computer Networks,1
+PAPER_0244,Analyzing Optimization for Artificial Intelligence,"Bobby Guerrero, Lance Simmons",2023,VLDB,Artificial Intelligence,0
+PAPER_0245,Optimizing Optimization for Theory,"Heather Williams, Heather Bolton",2023,SOSP,Theory,0
+PAPER_0758,Efficient Optimization for Artificial Intelligence,"Elizabeth Cross, Angela Brown",2023,SOSP,Artificial Intelligence,1
+PAPER_0246,Understanding Graph Algorithms for Machine Learning,"William Gould, Mark Cox",2023,SOSP,Machine Learning,0
+PAPER_0259,Learning Graph Algorithms for Theory,"Penny Bowman, Vincent Reynolds",2023,NeurIPS,Theory,0
+PAPER_0338,Learning Query Processing for Systems,"Kristen Rowe, Joseph Howard",2023,FOCS,Systems,0
+PAPER_0761,Understanding Neural Networks for Artificial Intelligence,"Andrew Fernandez, Jonathan Walker",2023,SIGMOD,Artificial Intelligence,0
+PAPER_0273,Improving Distributed Systems for Databases,"Johnny Khan, Julie Herrera",2023,SOSP,Databases,0
+PAPER_0445,Understanding Optimization for Systems,"Jennifer Morris, Nathan Nelson",2023,SOSP,Systems,0
+PAPER_0763,Optimizing Optimization for Systems,"Dylan Foster, Bradley Duncan",2023,NSDI,Systems,0
+PAPER_0307,Learning Optimization for Computer Networks,"Elizabeth Sharp, Matthew Schwartz",2023,SIGMOD,Computer Networks,0
+PAPER_0276,Understanding Query Processing for Systems,"Diana Hays, Barbara Hester",2023,ICML,Systems,0
+PAPER_0768,Scaling Neural Networks for Theory,"Eric Huerta, Wanda Ramos",2023,CVPR,Theory,0
+PAPER_0771,Efficient Optimization for Machine Learning,"Alexis Benson, Jerry Johnson",2023,NSDI,Machine Learning,0
+PAPER_0573,Optimizing Query Processing for Computer Networks,"Mason Moore, Sarah Booth",2023,NeurIPS,Computer Networks,0
+PAPER_0553,Scaling Query Processing for Theory,"Martha Smith, Jennifer James",2024,CVPR,Theory,0
+PAPER_0589,Improving Graph Algorithms for Theory,"Jason Graves, Elizabeth Miles",2024,STOC,Theory,0
+PAPER_0631,Improving Deep Learning for Artificial Intelligence,"Jessica Larsen, Nicholas Humphrey",2024,NeurIPS,Artificial Intelligence,0
+PAPER_0801,Improving Neural Networks for Artificial Intelligence,"Nathan Wilson, Teresa Horton",2024,FOCS,Artificial Intelligence,0
+PAPER_0566,Analyzing Distributed Systems for Databases,"Michael Brown, Caitlin Perry",2024,STOC,Databases,0
+PAPER_0027,Understanding Query Processing for Theory,"Shannon Jones, Michael Lewis",2024,SIGMOD,Theory,0
+PAPER_0453,Scaling Distributed Systems for Computer Networks,"Michelle Davis DVM, Kelly Haynes",2024,NSDI,Computer Networks,0
+PAPER_0564,Efficient Query Processing for Systems,"Anna Briggs, James Rivers",2024,ICML,Systems,0
+PAPER_0588,Learning Neural Networks for Theory,"Pamela Hill, Tracy Chavez",2024,STOC,Theory,0
+PAPER_0741,Optimizing Neural Networks for Theory,"Kenneth Huff, Kelly Miles",2024,CVPR,Theory,0
+PAPER_0562,Understanding Deep Learning for Machine Learning,"Emily Rodgers, Peter Williams",2024,ICML,Machine Learning,0
+PAPER_0013,Optimizing Deep Learning for Databases,"Justin Baker, Stephanie Ross",2024,NeurIPS,Databases,0
+PAPER_0689,Optimizing Graph Algorithms for Machine Learning,"William Wolfe, Michael Smith",2024,CVPR,Machine Learning,0
+PAPER_0066,Analyzing Distributed Systems for Computer Networks,"Mary Marshall, Daniel Kennedy",2024,STOC,Computer Networks,0
+PAPER_0212,Efficient Optimization for Databases,"Felicia Aguilar, Gregory Ponce",2024,FOCS,Databases,0
+PAPER_0239,Analyzing Graph Algorithms for Systems,"Curtis Williams, Kaylee Hays",2024,VLDB,Systems,0
+PAPER_0920,Analyzing Graph Algorithms for Computer Networks,"Patricia Schwartz, Mark Mills",2024,NSDI,Computer Networks,0
+PAPER_0899,Improving Deep Learning for Theory,"Jeremy Mosley, Martin Fitzpatrick",2024,SIGCOMM,Theory,0
+PAPER_0270,Scaling Graph Algorithms for Databases,"James Gilbert, Sean Moore",2024,CVPR,Databases,0
+PAPER_0892,Improving Deep Learning for Machine Learning,"Scott Anderson, Stephanie Knight",2024,FOCS,Machine Learning,0
+PAPER_0926,Scaling Neural Networks for Computer Networks,"Dominique Hamilton, Robert Chang",2024,NSDI,Computer Networks,0
+PAPER_0278,Scaling Distributed Systems for Theory,"Kathryn Williams, Gary Wells",2024,VLDB,Theory,0
+PAPER_0176,Improving Distributed Systems for Computer Networks,"Kerry Chavez DDS, Michael Farrell",2024,FOCS,Computer Networks,0
+PAPER_0728,Improving Graph Algorithms for Systems,"Brian Chen, Christopher Hill",2024,CVPR,Systems,0
+PAPER_0286,Efficient Deep Learning for Databases,"Reginald Knapp, Nancy Brown",2024,VLDB,Databases,0
+PAPER_0287,Efficient Query Processing for Computer Networks,"Daniel Nguyen, Kelly Edwards",2024,SIGCOMM,Computer Networks,0
+PAPER_0063,Improving Distributed Systems for Machine Learning,"Michelle Evans, Jason Powell",2024,SOSP,Machine Learning,0
+PAPER_0669,Analyzing Deep Learning for Artificial Intelligence,"Andrew Cruz, Miss Kelly Dawson",2024,FOCS,Artificial Intelligence,0
+PAPER_0345,Efficient Optimization for Systems,"Ryan Landry, Pamela Gutierrez",2024,VLDB,Systems,0
+PAPER_0347,Analyzing Neural Networks for Databases,"Mary Jensen, Mr. Aaron Arnold",2024,CVPR,Databases,0
+PAPER_0946,Understanding Query Processing for Machine Learning,"Stacy Rodriguez, Manuel Diaz",2024,NeurIPS,Machine Learning,0
+PAPER_0144,Scaling Neural Networks for Theory,"Lisa Allen, Briana Murray",2024,FOCS,Theory,0
+PAPER_0948,Efficient Graph Algorithms for Theory,"Brian Mendoza, Lauren Haley",2024,FOCS,Theory,0
+PAPER_0841,Efficient Query Processing for Computer Networks,"Charles Bush, David Jones",2024,VLDB,Computer Networks,0
+PAPER_0129,Efficient Distributed Systems for Artificial Intelligence,"Denise Davenport, Mrs. Kristen Reyes",2024,SIGMOD,Artificial Intelligence,0
+PAPER_0646,Scaling Neural Networks for Theory,"Christine Lopez, Mitchell Wilson",2024,STOC,Theory,0
+PAPER_0959,Optimizing Neural Networks for Artificial Intelligence,"Patricia Williams, Jesus Jackson",2024,VLDB,Artificial Intelligence,0
+PAPER_0423,Understanding Neural Networks for Artificial Intelligence,"Brandi Haney, Joseph Smith",2024,NSDI,Artificial Intelligence,0
+PAPER_0099,Learning Deep Learning for Computer Networks,"Adam Vaughan, Nathan Freeman",2024,SIGCOMM,Computer Networks,0
+PAPER_0081,Learning Deep Learning for Databases,"Lindsey Walker, Jeffrey Johnson",2024,SIGCOMM,Databases,0
+PAPER_0302,Scaling Neural Networks for Computer Networks,"Mrs. Virginia Daniels, Todd Rosales MD",2024,SOSP,Computer Networks,0
+PAPER_0608,Efficient Neural Networks for Systems,"Paul Moreno, Samantha Zavala MD",2024,ICML,Systems,0

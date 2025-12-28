@@ -1,0 +1,30 @@
+name: graphframes-demo
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    # Core Spark and GraphFrames
+    - pyspark==3.5.0
+    - graphframes==0.6
+
+    # Jupyter and notebook support
+    - jupyter==1.0.0
+    - notebook==7.0.6
+    - ipykernel==6.27.1
+
+    # Data manipulation and generation
+    - pandas==2.1.4
+    - numpy==1.26.2
+    - faker==22.0.0
+
+    # Visualization
+    - matplotlib==3.8.2
+    - seaborn==0.13.0
+    - networkx==3.2.1
+    - plotly==5.18.0
+
+    # Utilities
+    - python-dotenv==1.0.0

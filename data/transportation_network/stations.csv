@@ -1,0 +1,251 @@
+id,name,city,type,latitude,longitude,passengers_per_day
+STN_000,New York Central Station 0,New York,metro,42.055661,-110.306489,51639
+STN_001,New York Central Station 1,New York,bus,42.035358,-92.278008,94348
+STN_002,Houston Central Station 2,Houston,bus,25.685336,-111.881722,52082
+STN_003,Phoenix Central Station 3,Phoenix,bus,37.908636,-82.038823,51739
+STN_004,Phoenix Central Station 4,Phoenix,metro,30.070134,-89.644059,77493
+STN_005,Los Angeles Central Station 5,Los Angeles,metro,34.720131,-108.327719,95753
+STN_006,Chicago Central Station 6,Chicago,train,27.133154,-119.197017,56698
+STN_007,Phoenix Central Station 7,Phoenix,bus,43.56395,-81.216093,67335
+STN_008,New York Central Station 8,New York,bus,26.812405,-107.409303,74807
+STN_009,Phoenix Central Station 9,Phoenix,metro,38.279099,-82.72569,73700
+STN_010,Los Angeles Central Station 10,Los Angeles,metro,47.660095,-73.680937,68965
+STN_011,Houston Central Station 11,Houston,metro,35.428437,-74.953374,68217
+STN_012,Chicago Central Station 12,Chicago,bus,29.818662,-108.981331,73283
+STN_013,New York Central Station 13,New York,metro,39.604501,-92.951607,89920
+STN_014,Los Angeles Central Station 14,Los Angeles,bus,33.727475,-65.628599,80294
+STN_015,Phoenix Central Station 15,Phoenix,metro,40.746128,-74.428885,64392
+STN_016,Los Angeles Central Station 16,Los Angeles,metro,43.516053,-100.930113,52103
+STN_017,Los Angeles Central Station 17,Los Angeles,bus,45.156455,-106.119327,87170
+STN_018,Houston Central Station 18,Houston,metro,45.347713,-86.428888,75928
+STN_019,Chicago Central Station 19,Chicago,train,30.672433,-91.317912,59150
+STN_020,Phoenix Central Station 20,Phoenix,metro,45.649926,-101.03597,78077
+STN_021,Los Angeles Central Station 21,Los Angeles,metro,36.350864,-79.653071,83392
+STN_022,Los Angeles Central Station 22,Los Angeles,bus,28.679586,-84.171127,91120
+STN_023,New York Central Station 23,New York,bus,33.777244,-65.232717,75216
+STN_024,Chicago Central Station 24,Chicago,bus,44.797933,-124.311139,86256
+STN_025,New York Angel Harbor Station,New York,train,42.270189,-78.884076,18595
+STN_026,New York Jeffrey Street Station,New York,bus,34.999601,-97.776578,10617
+STN_027,Chicago Erica Plains Station,Chicago,metro,42.525131,-94.5391,17403
+STN_028,Chicago Brittany Bypass Station,Chicago,metro,39.006315,-115.829644,17635
+STN_029,Phoenix Clayton Fort Station,Phoenix,train,46.12535,-89.063325,18378
+STN_030,New York Anna Stravenue Station,New York,train,46.369268,-72.276687,4665
+STN_031,Los Angeles Robinson Radial Station,Los Angeles,metro,30.540047,-90.958583,2898
+STN_032,New York Pacheco Avenue Station,New York,bus,43.768535,-66.32093,16924
+STN_033,Los Angeles Helen Junctions Station,Los Angeles,metro,40.174269,-68.189079,5207
+STN_034,Chicago Moore Track Station,Chicago,metro,45.06596,-99.611724,18290
+STN_035,Phoenix Garcia Light Station,Phoenix,bus,41.397826,-101.060462,7591
+STN_036,Chicago Michael Key Station,Chicago,metro,45.691124,-97.910832,15355
+STN_037,Los Angeles Roman Stream Station,Los Angeles,metro,32.775968,-89.701477,3098
+STN_038,Phoenix Herrera Lane Station,Phoenix,metro,25.165389,-82.529543,8216
+STN_039,Los Angeles Andrea Village Station,Los Angeles,metro,45.82466,-73.421876,3208
+STN_040,Phoenix Ray Squares Station,Phoenix,bus,31.404977,-95.87513,8798
+STN_041,Los Angeles Brandon Forks Station,Los Angeles,train,38.252868,-110.420165,19711
+STN_042,Houston Galloway Walk Station,Houston,train,27.169493,-85.461035,7239
+STN_043,Houston Michelle Light Station,Houston,bus,35.741567,-81.255449,14470
+STN_044,New York Chavez Village Station,New York,metro,34.260289,-104.641844,2986
+STN_045,Los Angeles Martin Knoll Station,Los Angeles,train,29.374805,-98.083187,7278
+STN_046,Los Angeles Elizabeth Squares Station,Los Angeles,metro,35.640446,-72.530843,10127
+STN_047,Houston Chelsea Extension Station,Houston,bus,27.251901,-85.871306,19033
+STN_048,New York Frank Light Station,New York,metro,46.306441,-74.078256,4056
+STN_049,Houston Mayo Route Station,Houston,metro,36.071244,-73.120976,16913
+STN_050,Los Angeles Gabrielle Ville Station,Los Angeles,train,25.049574,-101.574695,13418
+STN_051,Chicago Jeremy Bypass Station,Chicago,bus,41.021605,-81.169681,14861
+STN_052,Houston Morales Circles Station,Houston,metro,29.367651,-111.937946,6072
+STN_053,Phoenix Robin Port Station,Phoenix,metro,26.402024,-106.183711,18766
+STN_054,Phoenix Lewis Parks Station,Phoenix,metro,36.565559,-73.836806,16623
+STN_055,New York Wilkerson Row Station,New York,bus,26.842564,-113.850502,17640
+STN_056,New York Thomas Dam Station,New York,bus,34.286838,-68.504232,8707
+STN_057,Los Angeles Julie Plain Station,Los Angeles,train,38.673941,-87.837109,19970
+STN_058,Phoenix Burgess Meadow Station,Phoenix,metro,37.024002,-68.917625,19521
+STN_059,Chicago Cox Dam Station,Chicago,bus,31.109134,-117.147303,8821
+STN_060,Chicago Davis Causeway Station,Chicago,metro,32.272076,-79.88813,15982
+STN_061,New York Eric Estate Station,New York,metro,39.286663,-91.220381,16017
+STN_062,New York Carlson Lights Station,New York,train,29.902549,-109.087975,18617
+STN_063,New York Carlson Mountain Station,New York,bus,33.499123,-115.53519,9004
+STN_064,Chicago Maddox Wall Station,Chicago,train,25.179931,-75.973752,18332
+STN_065,New York Erin Crescent Station,New York,bus,31.082716,-71.617238,5400
+STN_066,Phoenix Mack Junctions Station,Phoenix,bus,31.264009,-88.71021,6093
+STN_067,Chicago Kelly Estate Station,Chicago,bus,40.812434,-73.825231,7671
+STN_068,Houston Smith Stravenue Station,Houston,metro,45.822739,-74.233777,9228
+STN_069,Houston Stanton Track Station,Houston,metro,26.013996,-104.986608,10066
+STN_070,Chicago William Coves Station,Chicago,train,42.048311,-91.899175,6294
+STN_071,Phoenix Skinner Parkways Station,Phoenix,bus,27.573099,-68.296944,1316
+STN_072,Los Angeles Eric Track Station,Los Angeles,bus,25.828647,-102.847041,18877
+STN_073,Los Angeles Amber Tunnel Station,Los Angeles,metro,27.931247,-106.504499,15083
+STN_074,Chicago Carol Overpass Station,Chicago,train,40.687534,-84.983995,7883
+STN_075,Phoenix Daniel Lake Station,Phoenix,metro,47.398252,-80.031343,14316
+STN_076,Los Angeles Allen Garden Station,Los Angeles,bus,45.272573,-123.512818,6801
+STN_077,Chicago Christopher Oval Station,Chicago,metro,43.451408,-73.156158,14491
+STN_078,Chicago Tiffany Place Station,Chicago,metro,43.109614,-118.514262,6216
+STN_079,Houston David Mountains Station,Houston,train,29.590175,-69.892886,8288
+STN_080,Chicago Joseph Well Station,Chicago,train,30.127242,-85.398009,8457
+STN_081,Chicago Brandt Plains Station,Chicago,train,44.880118,-66.986654,10129
+STN_082,Chicago Jennifer Locks Station,Chicago,bus,34.192603,-66.131019,17692
+STN_083,Chicago Kim Path Station,Chicago,metro,27.65286,-66.775963,1904
+STN_084,Phoenix Martinez Fork Station,Phoenix,train,25.879916,-89.205725,9698
+STN_085,Chicago Matthew Radial Station,Chicago,train,38.942804,-94.314616,15299
+STN_086,Phoenix Brianna Avenue Station,Phoenix,metro,30.858618,-82.472883,7228
+STN_087,Phoenix Jean Circle Station,Phoenix,bus,40.797714,-68.584213,18643
+STN_088,Los Angeles Carlos Bypass Station,Los Angeles,train,34.91984,-68.067531,12934
+STN_089,Phoenix Jones Freeway Station,Phoenix,train,40.257912,-117.522481,11286
+STN_090,Phoenix Caldwell Forest Station,Phoenix,bus,40.338537,-105.429026,11134
+STN_091,Chicago Jennifer Ports Station,Chicago,train,27.927619,-99.77322,19166
+STN_092,Los Angeles Sanchez Mountains Station,Los Angeles,metro,31.921847,-92.123767,19648
+STN_093,Chicago Lee Court Station,Chicago,bus,29.834202,-77.85447,10401
+STN_094,Chicago Gomez Loop Station,Chicago,bus,35.161078,-84.462366,16236
+STN_095,Houston Shields Center Station,Houston,bus,40.153567,-107.972816,6560
+STN_096,Phoenix Bruce Stream Station,Phoenix,metro,27.147906,-67.88002,11983
+STN_097,Chicago Mcbride Coves Station,Chicago,metro,43.550947,-116.158762,8361
+STN_098,Los Angeles James Plain Station,Los Angeles,train,39.059301,-78.89064,16569
+STN_099,Houston Taylor Falls Station,Houston,train,29.47201,-83.218745,19863
+STN_100,Houston Ford Well Station,Houston,metro,28.394141,-83.742655,8994
+STN_101,Houston Scott Wall Station,Houston,bus,29.045394,-67.522037,8170
+STN_102,Houston Brent Plains Station,Houston,metro,37.820333,-69.951799,2645
+STN_103,Houston Tanya Terrace Station,Houston,bus,43.432582,-84.945336,5369
+STN_104,Phoenix Gabriel Oval Station,Phoenix,bus,46.850911,-71.514444,11397
+STN_105,Phoenix Lewis Locks Station,Phoenix,metro,44.103091,-92.127683,14983
+STN_106,Houston Franklin Alley Station,Houston,bus,30.961406,-110.165616,15747
+STN_107,Chicago Baker Tunnel Station,Chicago,train,36.145731,-110.645248,18081
+STN_108,New York Mitchell Square Station,New York,bus,30.393352,-104.849148,10362
+STN_109,New York Moore Hill Station,New York,metro,28.469105,-102.017882,5534
+STN_110,Los Angeles Tanya Prairie Station,Los Angeles,train,34.541962,-105.147117,3104
+STN_111,Houston Julie Centers Station,Houston,bus,29.757191,-99.791389,3040
+STN_112,New York Breanna Parkway Station,New York,train,33.748764,-124.646235,19864
+STN_113,Chicago Brian Pass Station,Chicago,train,44.629303,-67.79418,13779
+STN_114,Phoenix Melissa Cliff Station,Phoenix,train,43.396968,-71.131319,18895
+STN_115,Los Angeles Emma Freeway Station,Los Angeles,train,35.024227,-123.258511,9943
+STN_116,Houston Wilson Port Station,Houston,bus,44.33163,-69.827503,6408
+STN_117,Phoenix Beth Canyon Station,Phoenix,bus,45.859364,-89.486433,1883
+STN_118,New York Robert Prairie Station,New York,train,39.783242,-116.858031,3750
+STN_119,Los Angeles Donovan Ford Station,Los Angeles,train,30.983595,-105.35884,2647
+STN_120,Chicago Allen Locks Station,Chicago,train,42.508283,-102.252427,12059
+STN_121,Chicago Emily Hills Station,Chicago,metro,35.817057,-80.058544,3683
+STN_122,Chicago Stewart Terrace Station,Chicago,bus,39.953314,-78.126017,8347
+STN_123,New York Albert Road Station,New York,metro,46.84107,-113.038359,2016
+STN_124,Phoenix Charles Forest Station,Phoenix,metro,30.486534,-96.586336,5993
+STN_125,Phoenix Anderson Keys Station,Phoenix,train,35.695782,-109.625378,8142
+STN_126,Los Angeles Natasha Land Station,Los Angeles,train,42.889213,-115.174051,4753
+STN_127,New York Moore Village Station,New York,bus,25.590604,-106.282565,19962
+STN_128,Houston Carr Valley Station,Houston,bus,46.653824,-113.100213,13997
+STN_129,Los Angeles Elizabeth Plaza Station,Los Angeles,bus,41.035439,-106.905039,4339
+STN_130,Phoenix Huynh Cove Station,Phoenix,metro,43.313226,-91.044047,4966
+STN_131,Chicago Joseph Coves Station,Chicago,bus,34.852694,-102.765747,18456
+STN_132,Chicago Joseph Rapids Station,Chicago,metro,44.540239,-75.660145,1414
+STN_133,Houston Jennifer Ford Station,Houston,bus,39.618457,-75.277561,12868
+STN_134,Los Angeles Wagner Glen Station,Los Angeles,bus,29.05115,-93.695195,15270
+STN_135,Chicago Christopher Manors Station,Chicago,bus,42.816753,-97.107574,18634
+STN_136,Phoenix Williams Isle Station,Phoenix,metro,32.413005,-110.27029,9794
+STN_137,Chicago Dana Greens Station,Chicago,bus,30.608859,-97.117492,15771
+STN_138,Houston Joyce Plaza Station,Houston,metro,25.6601,-73.94283,12023
+STN_139,Houston Hoffman Creek Station,Houston,train,33.160974,-109.498855,7950
+STN_140,Phoenix Sierra Spurs Station,Phoenix,metro,37.783194,-94.002365,10052
+STN_141,New York Amy Village Station,New York,metro,41.561717,-95.685329,8908
+STN_142,Houston Aguilar Drive Station,Houston,train,35.308015,-123.965404,17083
+STN_143,Los Angeles Anderson Inlet Station,Los Angeles,bus,40.911105,-106.627638,14251
+STN_144,Chicago Nolan Underpass Station,Chicago,bus,37.729878,-104.374556,16507
+STN_145,Phoenix Rachel Fords Station,Phoenix,train,33.091642,-97.775284,11839
+STN_146,Chicago Elizabeth Knoll Station,Chicago,metro,27.775085,-113.444942,8554
+STN_147,Phoenix Dickson Summit Station,Phoenix,train,29.405442,-80.683721,7066
+STN_148,Phoenix Sara Freeway Station,Phoenix,metro,38.726187,-66.169362,18191
+STN_149,Chicago Theresa Valleys Station,Chicago,bus,33.300265,-106.863945,8454
+STN_150,Phoenix Nicole Burg Station,Phoenix,bus,31.309161,-66.542304,5147
+STN_151,Chicago Jill Isle Station,Chicago,metro,39.671002,-79.832469,5137
+STN_152,New York Pham Way Station,New York,train,31.539805,-96.277147,19810
+STN_153,Los Angeles Joseph Turnpike Station,Los Angeles,metro,30.807003,-73.296622,2683
+STN_154,New York Patrick Camp Station,New York,bus,36.310171,-90.378731,14130
+STN_155,New York Walker Viaduct Station,New York,train,28.431544,-91.229624,5971
+STN_156,New York Bailey View Station,New York,bus,27.724386,-79.133393,9132
+STN_157,Phoenix Jeffrey Shoals Station,Phoenix,train,42.840951,-102.177318,8395
+STN_158,Chicago Raymond Harbors Station,Chicago,bus,32.023746,-87.738361,15051
+STN_159,New York Tammy Harbors Station,New York,metro,39.386846,-109.121232,7808
+STN_160,Los Angeles May Locks Station,Los Angeles,metro,28.997712,-120.496108,8859
+STN_161,Houston Crosby Crescent Station,Houston,metro,40.855536,-96.805251,15762
+STN_162,Los Angeles White Greens Station,Los Angeles,train,41.259984,-82.820747,10440
+STN_163,New York Daniel Mews Station,New York,bus,46.249954,-77.730318,8648
+STN_164,Phoenix Chandler Island Station,Phoenix,bus,34.778196,-92.326257,7482
+STN_165,Los Angeles Obrien Pass Station,Los Angeles,metro,44.012517,-120.71541,9704
+STN_166,Chicago Paul Ports Station,Chicago,train,46.187428,-98.650793,19651
+STN_167,Chicago Jonathan Station Station,Chicago,train,46.681554,-94.971669,14189
+STN_168,Houston Smith Valley Station,Houston,bus,38.754843,-71.634627,3635
+STN_169,Chicago Michael Cliff Station,Chicago,bus,25.594893,-111.264535,9204
+STN_170,Phoenix Hanson Shore Station,Phoenix,train,47.990166,-84.663105,1679
+STN_171,Phoenix Jennifer Hills Station,Phoenix,bus,42.551507,-114.488556,2318
+STN_172,Houston Estrada Islands Station,Houston,bus,29.17425,-89.880222,10114
+STN_173,Houston Terry Plaza Station,Houston,train,35.810239,-100.499114,3989
+STN_174,New York James Shores Station,New York,train,32.585484,-83.37958,6269
+STN_175,Houston Byrd Extensions Station,Houston,train,25.844034,-119.716412,19025
+STN_176,Chicago Sullivan Village Station,Chicago,bus,47.314249,-100.749497,4798
+STN_177,New York Kevin Fords Station,New York,bus,35.625456,-121.747755,18779
+STN_178,Chicago Floyd Rest Station,Chicago,metro,39.384401,-79.400568,17334
+STN_179,Chicago Marshall Mills Station,Chicago,bus,28.013304,-107.718251,18996
+STN_180,Houston William Underpass Station,Houston,metro,25.663997,-87.198663,4978
+STN_181,Los Angeles Donna Haven Station,Los Angeles,metro,37.669297,-91.864915,11182
+STN_182,Los Angeles Davis Terrace Station,Los Angeles,metro,35.613302,-117.952031,4717
+STN_183,Houston Emily Fork Station,Houston,train,36.704056,-108.594506,10563
+STN_184,Houston Dylan Cape Station,Houston,metro,35.506089,-116.321482,8986
+STN_185,Phoenix Tracey Ridge Station,Phoenix,metro,42.164729,-116.809499,17654
+STN_186,Chicago Stanley Roads Station,Chicago,train,32.817131,-77.736956,14596
+STN_187,New York Jennifer Lights Station,New York,bus,41.699173,-74.751445,10268
+STN_188,Houston Ross Drive Station,Houston,train,35.27059,-95.939517,5869
+STN_189,Phoenix Patricia Wall Station,Phoenix,metro,33.675831,-69.028865,18807
+STN_190,Los Angeles Kimberly Forges Station,Los Angeles,train,33.80833,-73.639221,19736
+STN_191,New York Linda Square Station,New York,train,42.128218,-82.686327,11426
+STN_192,Houston Williams Gateway Station,Houston,bus,36.392559,-122.778823,5984
+STN_193,Phoenix Stephen Unions Station,Phoenix,train,45.003107,-72.548578,11878
+STN_194,New York Contreras Points Station,New York,metro,45.940159,-124.079144,18234
+STN_195,Houston Dodson Mills Station,Houston,train,26.72105,-78.108483,6058
+STN_196,Chicago Rivas Plaza Station,Chicago,bus,39.946243,-73.894082,14024
+STN_197,Phoenix Merritt Summit Station,Phoenix,train,46.945211,-87.392049,13452
+STN_198,Phoenix Cole Terrace Station,Phoenix,bus,39.201568,-110.913785,2176
+STN_199,Chicago Mary Harbor Station,Chicago,metro,42.175626,-98.961712,8454
+STN_200,New York Sims Harbor Station,New York,metro,28.82639,-107.032035,15538
+STN_201,New York Jones Heights Station,New York,train,43.3113,-107.397933,11629
+STN_202,Houston Joseph Island Station,Houston,bus,30.616541,-100.276895,5770
+STN_203,Los Angeles Devon Fort Station,Los Angeles,train,29.026595,-88.430493,6570
+STN_204,Phoenix Benson Squares Station,Phoenix,metro,36.446347,-90.010572,8891
+STN_205,Houston Caleb Lodge Station,Houston,train,35.570121,-84.989557,9322
+STN_206,Chicago Daniels Mall Station,Chicago,train,28.633439,-98.496213,18910
+STN_207,Phoenix Jamie Manor Station,Phoenix,train,39.69559,-99.541464,10802
+STN_208,Houston Stein Prairie Station,Houston,train,29.581991,-101.918405,10899
+STN_209,New York Melissa Track Station,New York,train,33.771379,-103.462451,8772
+STN_210,Chicago Woods Knoll Station,Chicago,train,47.492723,-85.506211,1718
+STN_211,New York Molina Walk Station,New York,metro,44.89655,-78.301303,19544
+STN_212,Phoenix Medina Street Station,Phoenix,metro,44.155295,-70.823905,17276
+STN_213,Phoenix Tracy Groves Station,Phoenix,train,30.037104,-113.592081,12544
+STN_214,Los Angeles Tucker Loaf Station,Los Angeles,train,45.778285,-86.219563,4183
+STN_215,Houston Caldwell Union Station,Houston,metro,38.330198,-81.058414,2093
+STN_216,Chicago Ramsey Ville Station,Chicago,metro,42.19206,-114.461596,11705
+STN_217,Phoenix Calhoun Road Station,Phoenix,metro,37.209605,-70.190782,12988
+STN_218,Chicago Rebecca Ramp Station,Chicago,train,47.249834,-107.291513,16789
+STN_219,New York Christopher Meadow Station,New York,metro,47.146546,-116.554579,16346
+STN_220,Houston Michelle Falls Station,Houston,metro,33.412826,-77.559082,19262
+STN_221,Chicago Jorge Islands Station,Chicago,bus,27.842541,-102.88486,18582
+STN_222,Chicago Shawn Junction Station,Chicago,metro,43.915598,-68.582486,13485
+STN_223,Los Angeles Ramirez Village Station,Los Angeles,bus,25.575567,-71.945909,16449
+STN_224,Chicago King Common Station,Chicago,train,39.896005,-86.875765,8253
+STN_225,Chicago Smith Plains Station,Chicago,metro,27.683547,-122.279191,14379
+STN_226,Chicago Zoe Keys Station,Chicago,bus,27.670771,-110.911998,17142
+STN_227,Los Angeles Debra Tunnel Station,Los Angeles,bus,35.433806,-84.770827,13735
+STN_228,Phoenix Karen Gateway Station,Phoenix,train,38.508828,-81.404051,14733
+STN_229,New York Mary Road Station,New York,train,39.160001,-68.656816,17034
+STN_230,New York John Mountains Station,New York,metro,29.997203,-98.318248,13141
+STN_231,Chicago Anne Forge Station,Chicago,bus,47.561338,-102.959902,4255
+STN_232,Chicago Lyons Trafficway Station,Chicago,metro,34.157212,-113.611486,2984
+STN_233,Houston Jackson Rest Station,Houston,bus,40.243681,-86.497732,4003
+STN_234,New York Kimberly Estates Station,New York,metro,43.096276,-110.385866,2657
+STN_235,Phoenix Rodriguez Burg Station,Phoenix,metro,26.578034,-79.090557,7724
+STN_236,Phoenix Johnston Lane Station,Phoenix,metro,43.700219,-111.020079,8076
+STN_237,Phoenix David Flat Station,Phoenix,metro,31.377321,-65.958312,1092
+STN_238,Phoenix Brittany Village Station,Phoenix,metro,43.365818,-118.404419,9213
+STN_239,Los Angeles Curtis Trail Station,Los Angeles,bus,33.239572,-77.694108,1486
+STN_240,Chicago Jefferson Rapid Station,Chicago,bus,29.007663,-121.856059,1517
+STN_241,Houston Laura Port Station,Houston,train,27.613934,-121.186518,18238
+STN_242,Chicago Michael Meadow Station,Chicago,metro,38.654318,-97.879675,17817
+STN_243,Phoenix Jones Rue Station,Phoenix,bus,41.726589,-70.474899,2420
+STN_244,Phoenix Smith Manor Station,Phoenix,metro,35.534978,-67.158429,10883
+STN_245,Houston Garcia Lake Station,Houston,bus,34.804293,-118.52229,14160
+STN_246,Houston Zimmerman Mews Station,Houston,metro,45.683136,-105.673291,3408
+STN_247,New York Jessica Run Station,New York,bus,31.325368,-87.015397,5135
+STN_248,Chicago Gilbert Plain Station,Chicago,train,47.876438,-93.16659,13481
+STN_249,Phoenix Marshall Views Station,Phoenix,bus,27.281105,-82.893235,15096
