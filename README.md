@@ -31,6 +31,10 @@ graphframes/
 
 ## Prerequisites
 
+- **Java 11 or 17** (required for PySpark/Spark)
+  - macOS: `brew install openjdk@11`
+  - Ubuntu/Debian: `sudo apt install openjdk-11-jdk`
+  - Windows: Download from [Adoptium](https://adoptium.net/)
 - Python 3.8 or higher (tested with Python 3.12.2)
 - 4GB+ RAM recommended
 - macOS, Linux, or Windows with WSL
@@ -40,11 +44,23 @@ graphframes/
 ### Option 1: Conda Environment (Recommended)
 
 ```bash
+# Install Java (if not already installed)
+# macOS:
+brew install openjdk@11
+
+# Add Java to your shell profile (~/.zshrc or ~/.bash_profile)
+echo 'export PATH="/opt/homebrew/opt/openjdk@11/bin:$PATH"' >> ~/.zshrc
+echo 'export JAVA_HOME="$(/usr/libexec/java_home -v 11)"' >> ~/.zshrc
+source ~/.zshrc
+
 # Create conda environment from YAML file
 conda env create -f environment.yml
 
 # Activate the environment
 conda activate graphframes-demo
+
+# Verify Java is accessible
+java -version
 ```
 
 ### Option 2: Automated Setup with venv
@@ -167,6 +183,51 @@ generate_transportation_network(n_stations=200, n_routes=400)
 All generators use `seed=42` for reproducibility. Change the seed for different networks.
 
 ## Troubleshooting
+
+### Java Runtime Not Found
+
+If you see "Unable to locate a Java Runtime" or "JAVA_GATEWAY_EXITED":
+
+**macOS:**
+```bash
+# Install Java
+brew install openjdk@11
+
+# Set environment variables
+export PATH="/opt/homebrew/opt/openjdk@11/bin:$PATH"
+export JAVA_HOME="$(/usr/libexec/java_home -v 11)"
+
+# Add to shell profile for persistence
+echo 'export PATH="/opt/homebrew/opt/openjdk@11/bin:$PATH"' >> ~/.zshrc
+echo 'export JAVA_HOME="$(/usr/libexec/java_home -v 11)"' >> ~/.zshrc
+
+# Verify installation
+java -version
+```
+
+**Linux:**
+```bash
+# Install Java
+sudo apt install openjdk-11-jdk
+
+# Set JAVA_HOME
+export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64
+echo 'export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64' >> ~/.bashrc
+```
+
+**Important:** After setting Java environment variables, restart your terminal or Jupyter server for changes to take effect.
+
+### Checkpoint Directory Error
+
+If you see "Checkpoint directory is not set" when using `connectedComponents()`:
+
+```python
+# Add this after creating SparkSession
+import tempfile
+import os
+checkpoint_dir = os.path.join(tempfile.gettempdir(), "spark-checkpoint")
+spark.sparkContext.setCheckpointDir(checkpoint_dir)
+```
 
 ### GraphFrames JAR Not Found
 

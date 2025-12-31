@@ -1,9 +1,10 @@
-name: graphframes-demo
+name: graphframes
 channels:
   - conda-forge
   - defaults
 dependencies:
   - python=3.12
+  - openjdk=11
   - pip
   - pip:
     # Core Spark and GraphFrames
